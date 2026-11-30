@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-11-29T22:45:46.321415",
- "count": 31,
+ "generated": "2026-11-30T15:48:50.099473",
+ "count": 34,
  "events": [
   {
    "name": "Работилница Буркани с декупаж, заскрежаване и декорация",
@@ -202,6 +202,17 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "BEAUTY SPA DAY – Време е Да Се Погрижим За Себе Си!",
+   "venue": "Южен Парк  - Гоце Делчев бл. 102",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-12T12:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/beauty-spa-day-vreme-e-da-se-pogrizhim-za-sebe-si-9227",
+   "src": "bilet",
+   "addr": "Южен Парк  - Гоце Делчев бл. 102"
+  },
+  {
    "name": "30 artists Live Band at Club Mixtape 5 / 14.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -235,17 +246,6 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
-   "name": "DataCon Sofia 2027: First Principles",
-   "venue": "Planet Schwarz Tech Theater",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-01-20T09:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/datacon-sofia-2027-first-principles-8973",
-   "src": "bilet",
-   "addr": "Промишлена зона Хладилника, бул. \"Черни връх\" 51, офис х"
-  },
-  {
    "name": "Disney - ФАНТАЗИЯ - Концерт на живо",
    "venue": "НДК",
    "lat": 42.6866,
@@ -254,7 +254,7 @@
    "start": "2027-01-23T18:00:00+03:00",
    "url": "https://www.bilet.bg/bg/events/disney-fantazia-kontsert-na-zhivo-8636",
    "src": "bilet",
-   "addr": "НДК, бул. „България“, София"
+   "addr": "НДК, пл. „България“ № 1"
   },
   {
    "name": "U.D.O. - TRIPLE ANNIVERSARY Tour 2027",
@@ -276,7 +276,7 @@
    "start": "2027-02-21T19:30:00+03:00",
    "url": "https://www.bilet.bg/bg/events/molets-zhar-ndk-2102-9217",
    "src": "bilet",
-   "addr": "НДК, бул. „България“, София"
+   "addr": "НДК, пл. „България“ № 1"
   },
   {
    "name": "Vomitory live in Sofia",
@@ -309,7 +309,7 @@
    "start": "2027-03-19T20:00:00+03:00",
    "url": "https://www.bilet.bg/bg/events/chris-norman-live-sofia-8264",
    "src": "bilet",
-   "addr": "НДК, бул. „България“, София"
+   "addr": "НДК, пл. „България“ № 1"
   },
   {
    "name": "The Crazy World of Arthur Brown Live in Sofia/Threechords",
@@ -334,6 +334,17 @@
    "addr": "Ул. Манастирска 35, кв. Гео Милев, София 1111"
   },
   {
+   "name": "DiziCon 2027",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-04-17T09:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dizicon-2027-9202",
+   "src": "bilet",
+   "addr": "България 1"
+  },
+  {
    "name": "16 Horsepower Live In Sofia/Threechords",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -343,6 +354,28 @@
    "url": "https://www.bilet.bg/bg/events/16-horsepower-live-in-sofiathreechords-8979",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "Disrupt Sofia vol. 8 \"Common Sense\"",
+   "venue": "Зала Академик",
+   "lat": 42.668,
+   "lon": 23.352,
+   "cap": 1200,
+   "start": "2027-06-03T18:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/disrupt-sofia-vol-8-common-sense-9243",
+   "src": "bilet",
+   "addr": "Студентски Комплекс, улица \"Академик Стефан Младенов\" 3"
+  },
+  {
+   "name": "Work SHIFT: MOVE",
+   "venue": "Planet Schwarz Tech Theater",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-06-08T09:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/work-shift-move-9225",
+   "src": "bilet",
+   "addr": "Промишлена зона Хладилника, бул. \"Черни връх\" 51, офис х"
   }
  ]
 }
