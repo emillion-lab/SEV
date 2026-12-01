@@ -1,29 +1,18 @@
 {
  "source": "bilet.bg",
- "generated": "2026-11-30T16:44:21.507078",
- "count": 33,
+ "generated": "2026-12-01T07:05:12.945403",
+ "count": 41,
  "events": [
   {
-   "name": "Клиентът идва с AI. Готов ли е вашият сайт?",
-   "venue": "Barter Community",
-   "lat": null,
-   "lon": null,
+   "name": "Дни на предизвикателствата - Еднодневен билет 01.12.2026",
+   "venue": "Дом на киното",
+   "lat": 42.7002409,
+   "lon": 23.3238314,
    "cap": 500,
-   "start": "2026-11-30T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/klientut-idva-s-ai-gotov-li-e-vashiat-sayt-9245",
+   "start": "2026-12-01T18:45:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dni-na-predizvikatelstvata-ednodneven-bilet-01122026-8781",
    "src": "bilet",
-   "addr": "Бизнес център Витоша, бул. Черни Връх 47, ет. 6"
-  },
-  {
-   "name": "РАЗКАЖИ МИ за БЛАГОДАРНОСТТА",
-   "venue": "Жираф Кафе",
-   "lat": 42.6854773,
-   "lon": 23.3233883,
-   "cap": 500,
-   "start": "2026-11-30T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razkazhi-mi-za-blagodarnostta-9261",
-   "src": "bilet",
-   "addr": "София Център, ул. \"Любен Каравелов\" 70"
+   "addr": "ул. „Екзарх Йосиф“ 37"
   },
   {
    "name": "Дни на предизвикателствата -Тридневни билети от 01-03.12.2026",
@@ -70,6 +59,17 @@
    "addr": "бул. „Илиянци“ № 1И, кв. „Орландовци"
   },
   {
+   "name": "Коледно парти - SheCircle",
+   "venue": "Rosslyn Central Park Hotel Sofia",
+   "lat": 42.6640603,
+   "lon": 23.2887209,
+   "cap": 500,
+   "start": "2026-12-02T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koledno-parti-shecircle-9142",
+   "src": "bilet",
+   "addr": "бул.\"Витоша\" 106"
+  },
+  {
    "name": "Desy & The Visual Madmen 02/12/2026 @ Malkata Tekila Sofia",
    "venue": "Малката Текила",
    "lat": 42.695,
@@ -77,6 +77,50 @@
    "cap": 400,
    "start": "2026-12-02T20:00:00+03:00",
    "url": "https://www.bilet.bg/bg/events/desy-the-visual-madmen-02122026-at-malkata-tekila-sofia-9231",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "IV-та Национална конференция за интериорен дизайн",
+   "venue": "Топлоцентрала",
+   "lat": 42.6800029,
+   "lon": 23.3155763,
+   "cap": 500,
+   "start": "2026-12-03T13:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/iv-ta-natsionalna-konferentsia-za-interioren-dizayn-7679",
+   "src": "bilet",
+   "addr": "София, ул. \"Емил Берсински\" № 5"
+  },
+  {
+   "name": "Дни на предизвикателствата - Еднодневен билет 03.12.2026",
+   "venue": "Дом на киното",
+   "lat": 42.7002409,
+   "lon": 23.3238314,
+   "cap": 500,
+   "start": "2026-12-03T18:45:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dni-na-predizvikatelstvata-ednodneven-bilet-03122026-8787",
+   "src": "bilet",
+   "addr": "ул. „Екзарх Йосиф“ 37"
+  },
+  {
+   "name": "Devaloop (AUT) at Club Mixtape 5",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2026-12-03T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/devaloop-aut-at-club-mixtape-5-9204",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "JEREMY? | 3.12 THU | Малката Текила София",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-03T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/jeremy-312-thu-malkata-tekila-sofia-9093",
    "src": "bilet",
    "addr": "ул. Ангел Кънчев 1"
   },
@@ -92,6 +136,28 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "MONOLORD & STONED JESUS live in Sofia",
+   "venue": "Дом на културата \"Средец\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-03T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/monolord-stoned-jesus-live-in-sofia-8988",
+   "src": "bilet",
+   "addr": "бул. Кракра 2А"
+  },
+  {
+   "name": "Аз рисувам като ... Клод Моне - ателие за деца",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-04T16:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-klod-mone-atelie-za-detsa-8846",
+   "src": "bilet",
+   "addr": "ул. Оборище 73"
+  },
+  {
    "name": "Аз рисувам като ... Клод Моне - ателие за възрастни",
    "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
    "lat": null,
@@ -103,15 +169,37 @@
    "addr": "ул. Оборище 73"
   },
   {
-   "name": "The Wonder Girls EMO/ROCK Night @ MIXTAPE 5, София",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-04T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/the-wonder-girls-emorock-night-at-mixtape-5-sofia-9160",
+   "name": "GEN Z vs MILLENNIALS * Стендъп Комедия * клуб ПАВЕ 4.12",
+   "venue": "клуб Паве",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-04T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/gen-z-vs-millennials-stendup-komedia-klub-pave-412-9298",
    "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+   "addr": "пл. Славейков 4"
+  },
+  {
+   "name": "Night of Folklore vol.4",
+   "venue": "Live & Loud",
+   "lat": 42.6960345,
+   "lon": 23.320269,
+   "cap": 500,
+   "start": "2026-12-04T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/night-of-folklore-vol4-9049",
+   "src": "bilet",
+   "addr": "ул. Позитано 8"
+  },
+  {
+   "name": "Funkilicious LIVE - Бар Петък - 04.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-04T20:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/funkilicious-live-bar-petuk-04122026-9249",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "RAKIA & SPIRITS Fest SOFIA 2026",
@@ -147,6 +235,17 @@
    "addr": "ул. Сердика 24"
   },
   {
+   "name": "Аз рисувам като ... Клод Моне - ателие за възрастни",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2026-12-05T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-klod-mone-atelie-za-vuzrastni-8532",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
+  },
+  {
    "name": "Red Bull SoundClash",
    "venue": "Интер Експо Център",
    "lat": 42.652,
@@ -156,6 +255,28 @@
    "url": "https://www.bilet.bg/bg/events/red-bull-soundclash-9190",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
+  },
+  {
+   "name": "DISCOGYM | 5 Dec | Bar Pineapple Express",
+   "venue": "Bar Pineapple Express",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-05T18:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/discogym-5-dec-bar-pineapple-express-9286",
+   "src": "bilet",
+   "addr": "София Център, ул. 6-ти септември, 1000 София"
+  },
+  {
+   "name": "С/Звяра в човека - Драмеди Джуниър",
+   "venue": "Арт зала Хайтов",
+   "lat": 42.6753427,
+   "lon": 23.3575957,
+   "cap": 500,
+   "start": "2026-12-05T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/szvara-v-choveka-dramedi-dzhuniur-8728",
+   "src": "bilet",
+   "addr": "ул. Ю. Гагарин 7"
   },
   {
    "name": "8 Години COOL DEN with special guests HELLBOUND",
@@ -169,6 +290,50 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "K-Pop Night with Mary Jangmi / Winter Edition / Mixtape 5 / 05.12",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2026-12-05T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/k-pop-night-with-mary-jangmi-winter-edition-mixtape-5-0512-9223",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "90's kids @ Malkata tekila Sofia - 05.12",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-05T22:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/90s-kids-at-malkata-tekila-sofia-0512-9274",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "Ministry of Pop \"Whimsy Banquet\" at PAVE",
+   "venue": "клуб Паве",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-05T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/ministry-of-pop-whimsy-banquet-at-pave-9182",
+   "src": "bilet",
+   "addr": "пл. Славейков 4"
+  },
+  {
+   "name": "Pressure Unit | BEYOND THE NOISE",
+   "venue": "Club Mesmeric",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-05T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/pressure-unit-beyond-the-noise-9185",
+   "src": "bilet",
+   "addr": "София Център, ул. Фритьоф Нансен 25 София"
+  },
+  {
    "name": "Christmas Wine Market 2026",
    "venue": "Централен Военен Клуб",
    "lat": 42.6952364,
@@ -178,17 +343,6 @@
    "url": "https://www.bilet.bg/bg/events/christmas-wine-market-2026-8939",
    "src": "bilet",
    "addr": "бул. Цар Освободител 7"
-  },
-  {
-   "name": "Toody Cole and Her Band/ Jenny Don't & The Spurs Live in Sofia/ Threechords",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-06T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/toody-cole-and-her-band-jenny-dont-the-spurs-live-in-sofia-threechords-8256",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "BEAUTY SPA DAY – Време е Да Се Погрижим За Себе Си!",
@@ -246,17 +400,6 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "U.D.O. - TRIPLE ANNIVERSARY Tour 2027",
-   "venue": "Зала Христо Ботев Студентски Град",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-02-04T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/udo-triple-anniversary-tour-2027-8085",
-   "src": "bilet",
-   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
-  },
-  {
    "name": "Молец - \"ЖАР\" -  НДК - 21.02.",
    "venue": "НДК",
    "lat": 42.6866,
@@ -268,28 +411,6 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "Vomitory live in Sofia",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-03-04T18:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/vomitory-live-in-sofia-8469",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "TARJA: FRISSON LIVE 2027 - Sofia",
-   "venue": "Зала Христо Ботев Студентски Град",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-03-18T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/tarja-frisson-live-2027-sofia-8439",
-   "src": "bilet",
-   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
-  },
-  {
    "name": "Chris Norman Live Sofia",
    "venue": "НДК",
    "lat": 42.6866,
@@ -299,28 +420,6 @@
    "url": "https://www.bilet.bg/bg/events/chris-norman-live-sofia-8264",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
-  },
-  {
-   "name": "The Crazy World of Arthur Brown Live in Sofia/Threechords",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-03-19T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/the-crazy-world-of-arthur-brown-live-in-sofiathreechords-8523",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "ЖИВИ ДИНОЗАВРИ - В търсене на яйцето - София",
-   "venue": "Асикс Арена",
-   "lat": 42.669,
-   "lon": 23.3757,
-   "cap": 4000,
-   "start": "2027-04-11T13:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/zhivi-dinozavri-v-tursene-na-aytseto-sofia-7913",
-   "src": "bilet",
-   "addr": "Ул. Манастирска 35, кв. Гео Милев, София 1111"
   },
   {
    "name": "DiziCon 2027",
@@ -354,17 +453,6 @@
    "url": "https://www.bilet.bg/bg/events/disrupt-sofia-vol-8-common-sense-9243",
    "src": "bilet",
    "addr": "Студентски Комплекс, улица \"Академик Стефан Младенов\" 3"
-  },
-  {
-   "name": "Work SHIFT: MOVE",
-   "venue": "Planet Schwarz Tech Theater",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-06-08T09:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/work-shift-move-9225",
-   "src": "bilet",
-   "addr": "Промишлена зона Хладилника, бул. \"Черни връх\" 51, офис х"
   }
  ]
 }
