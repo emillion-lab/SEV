@@ -1,19 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-01T07:05:12.945403",
- "count": 41,
+ "generated": "2026-12-02T14:00:41.743311",
+ "count": 40,
  "events": [
-  {
-   "name": "Дни на предизвикателствата - Еднодневен билет 01.12.2026",
-   "venue": "Дом на киното",
-   "lat": 42.7002409,
-   "lon": 23.3238314,
-   "cap": 500,
-   "start": "2026-12-01T18:45:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/dni-na-predizvikatelstvata-ednodneven-bilet-01122026-8781",
-   "src": "bilet",
-   "addr": "ул. „Екзарх Йосиф“ 37"
-  },
   {
    "name": "Дни на предизвикателствата -Тридневни билети от 01-03.12.2026",
    "venue": "Дом на киното",
@@ -112,17 +101,6 @@
    "url": "https://www.bilet.bg/bg/events/devaloop-aut-at-club-mixtape-5-9204",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "JEREMY? | 3.12 THU | Малката Текила София",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-03T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/jeremy-312-thu-malkata-tekila-sofia-9093",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
   },
   {
    "name": "Kader Tarhanine Live @ Mixtape 5",
@@ -343,6 +321,17 @@
    "url": "https://www.bilet.bg/bg/events/christmas-wine-market-2026-8939",
    "src": "bilet",
    "addr": "бул. Цар Освободител 7"
+  },
+  {
+   "name": "BLVKCAT at Soda, Sunday event",
+   "venue": "Bar Soda",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-06T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/blvkcat-at-soda-sunday-event-9327",
+   "src": "bilet",
+   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
   },
   {
    "name": "BEAUTY SPA DAY – Време е Да Се Погрижим За Себе Си!",
