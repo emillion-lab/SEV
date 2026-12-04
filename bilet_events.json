@@ -1,63 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-04T13:56:35.181652",
- "count": 38,
+ "generated": "2026-12-04T23:22:26.544933",
+ "count": 36,
  "events": [
-  {
-   "name": "Аз рисувам като ... Клод Моне - ателие за деца",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-04T16:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-klod-mone-atelie-za-detsa-8846",
-   "src": "bilet",
-   "addr": "ул. Оборище 73"
-  },
-  {
-   "name": "Аз рисувам като ... Клод Моне - ателие за възрастни",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-04T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-klod-mone-atelie-za-vuzrastni-8847",
-   "src": "bilet",
-   "addr": "ул. Оборище 73"
-  },
-  {
-   "name": "GEN Z vs MILLENNIALS * Стендъп Комедия * клуб ПАВЕ 4.12",
-   "venue": "клуб Паве",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-04T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/gen-z-vs-millennials-stendup-komedia-klub-pave-412-9298",
-   "src": "bilet",
-   "addr": "пл. Славейков 4"
-  },
-  {
-   "name": "Night of Folklore vol.4",
-   "venue": "Live & Loud",
-   "lat": 42.6960345,
-   "lon": 23.320269,
-   "cap": 500,
-   "start": "2026-12-04T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/night-of-folklore-vol4-9049",
-   "src": "bilet",
-   "addr": "ул. Позитано 8"
-  },
-  {
-   "name": "Funkilicious LIVE - Бар Петък - 04.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-04T20:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/funkilicious-live-bar-petuk-04122026-9249",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
   {
    "name": "RAKIA & SPIRITS Fest SOFIA 2026",
    "venue": "НДК",
@@ -279,6 +224,17 @@
    "addr": "ул. Ангел Кънчев 1"
   },
   {
+   "name": "ГАЛ САСОН за астрологичните аспекти на 2027 година: обзорна лекция, упражнения, практики",
+   "venue": "Български културен център",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-11T18:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/gal-sason-za-astrologichnite-aspekti-na-2027-godina-obzorna-lektsia-uprazhnenia-praktiki-9147",
+   "src": "bilet",
+   "addr": "София Център, ул. \"Веслец\" 13, 1000 София"
+  },
+  {
    "name": "BEAUTY SPA DAY – Време е Да Се Погрижим За Себе Си!",
    "venue": "Южен Парк  - Гоце Делчев бл. 102",
    "lat": null,
@@ -288,6 +244,28 @@
    "url": "https://www.bilet.bg/bg/events/beauty-spa-day-vreme-e-da-se-pogrizhim-za-sebe-si-9227",
    "src": "bilet",
    "addr": "Южен Парк  - Гоце Делчев бл. 102"
+  },
+  {
+   "name": "🛸 ДА НАПРАВИМ НАЙ-ГОЛЕМИЯ ХАНДПАН КРЪГ - С БЪНИ / bunyverse",
+   "venue": "Soul Space",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-12T14:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/da-napravim-nay-golemia-handpan-krug-s-buni-bunyverse-9333",
+   "src": "bilet",
+   "addr": "ул. Сердика 24"
+  },
+  {
+   "name": "Аз рисувам като ... Едгар Дега - ателие за деца",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2026-12-12T14:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-edgar-dega-atelie-za-detsa-8552",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "30 artists Live Band at Club Mixtape 5 / 14.12",
