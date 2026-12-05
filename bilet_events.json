@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-04T23:22:26.544933",
- "count": 36,
+ "generated": "2026-12-05T13:31:49.909481",
+ "count": 35,
  "events": [
   {
    "name": "RAKIA & SPIRITS Fest SOFIA 2026",
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/rakia-spirits-fest-sofia-2026-8952",
    "src": "bilet",
    "addr": "Национален дворец на културата, пл. „България“ № 1"
-  },
-  {
-   "name": "Аз рисувам като ... Клод Моне - ателие за деца",
-   "venue": "АРТ Къща",
-   "lat": 42.6892355,
-   "lon": 23.3087338,
-   "cap": 500,
-   "start": "2026-12-05T14:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-klod-mone-atelie-za-detsa-8551",
-   "src": "bilet",
-   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "DRUM & DANCE Circle 💃",
@@ -68,17 +57,6 @@
    "url": "https://www.bilet.bg/bg/events/discogym-5-dec-bar-pineapple-express-9286",
    "src": "bilet",
    "addr": "София Център, ул. 6-ти септември, 1000 София"
-  },
-  {
-   "name": "С/Звяра в човека - Драмеди Джуниър",
-   "venue": "Арт зала Хайтов",
-   "lat": 42.6753427,
-   "lon": 23.3575957,
-   "cap": 500,
-   "start": "2026-12-05T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/szvara-v-choveka-dramedi-dzhuniur-8728",
-   "src": "bilet",
-   "addr": "ул. Ю. Гагарин 7"
   },
   {
    "name": "8 Години COOL DEN with special guests HELLBOUND",
@@ -268,6 +246,28 @@
    "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
+   "name": "Аз рисувам като ... Едгар Дега - ателие за възрастни",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2026-12-12T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-edgar-dega-atelie-za-vuzrastni-8533",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
+  },
+  {
+   "name": "🎄 Коледен Хандпан Концерт 2026 | Handpan Collective",
+   "venue": "Soul Space",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-12T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koleden-handpan-kontsert-2026-handpan-collective-9269",
+   "src": "bilet",
+   "addr": "ул. Сердика 24"
+  },
+  {
    "name": "30 artists Live Band at Club Mixtape 5 / 14.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -343,17 +343,6 @@
    "url": "https://www.bilet.bg/bg/events/molets-zhar-ndk-2102-9217",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
-  },
-  {
-   "name": "TARJA: FRISSON LIVE 2027 - Sofia",
-   "venue": "Зала Христо Ботев Студентски Град",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-03-18T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/tarja-frisson-live-2027-sofia-8439",
-   "src": "bilet",
-   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
   },
   {
    "name": "Chris Norman Live Sofia",
