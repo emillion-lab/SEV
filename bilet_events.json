@@ -1,118 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-05T13:31:49.909481",
- "count": 35,
+ "generated": "2026-12-05T22:46:01.956017",
+ "count": 36,
  "events": [
-  {
-   "name": "RAKIA & SPIRITS Fest SOFIA 2026",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2026-12-05T12:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/rakia-spirits-fest-sofia-2026-8952",
-   "src": "bilet",
-   "addr": "Национален дворец на културата, пл. „България“ № 1"
-  },
-  {
-   "name": "DRUM & DANCE Circle 💃",
-   "venue": "Soul Space",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-05T17:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/drum-dance-circle-9284",
-   "src": "bilet",
-   "addr": "ул. Сердика 24"
-  },
-  {
-   "name": "Аз рисувам като ... Клод Моне - ателие за възрастни",
-   "venue": "АРТ Къща",
-   "lat": 42.6892355,
-   "lon": 23.3087338,
-   "cap": 500,
-   "start": "2026-12-05T18:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-klod-mone-atelie-za-vuzrastni-8532",
-   "src": "bilet",
-   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
-  },
-  {
-   "name": "Red Bull SoundClash",
-   "venue": "Интер Експо Център",
-   "lat": 42.652,
-   "lon": 23.376,
-   "cap": 3000,
-   "start": "2026-12-05T18:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/red-bull-soundclash-9190",
-   "src": "bilet",
-   "addr": "бул. Цариградско шосе 147"
-  },
-  {
-   "name": "DISCOGYM | 5 Dec | Bar Pineapple Express",
-   "venue": "Bar Pineapple Express",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-05T18:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/discogym-5-dec-bar-pineapple-express-9286",
-   "src": "bilet",
-   "addr": "София Център, ул. 6-ти септември, 1000 София"
-  },
-  {
-   "name": "8 Години COOL DEN with special guests HELLBOUND",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-05T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/8-godini-cool-den-with-special-guests-hellbound-9103",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "K-Pop Night with Mary Jangmi / Winter Edition / Mixtape 5 / 05.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-05T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/k-pop-night-with-mary-jangmi-winter-edition-mixtape-5-0512-9223",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "90's kids @ Malkata tekila Sofia - 05.12",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-05T22:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/90s-kids-at-malkata-tekila-sofia-0512-9274",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
-  {
-   "name": "Ministry of Pop \"Whimsy Banquet\" at PAVE",
-   "venue": "клуб Паве",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-05T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/ministry-of-pop-whimsy-banquet-at-pave-9182",
-   "src": "bilet",
-   "addr": "пл. Славейков 4"
-  },
-  {
-   "name": "Pressure Unit | BEYOND THE NOISE",
-   "venue": "Club Mesmeric",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-05T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/pressure-unit-beyond-the-noise-9185",
-   "src": "bilet",
-   "addr": "София Център, ул. Фритьоф Нансен 25 София"
-  },
   {
    "name": "Christmas Wine Market 2026",
    "venue": "Централен Военен Клуб",
@@ -178,6 +68,17 @@
    "url": "https://www.bilet.bg/bg/events/8-mi-dekemvri-studentski-praznik-natfiz-9337",
    "src": "bilet",
    "addr": "Бул. Цар Освободител №10"
+  },
+  {
+   "name": "Театърът на твоята история",
+   "venue": "Арт зала Хайтов",
+   "lat": 42.6753427,
+   "lon": 23.3575957,
+   "cap": 500,
+   "start": "2026-12-09T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/teaturut-na-tvoata-istoria-9265",
+   "src": "bilet",
+   "addr": "ул. Ю. Гагарин 7"
   },
   {
    "name": "Dinner with a Spark by Singles of Sofia",
@@ -268,6 +169,105 @@
    "addr": "ул. Сердика 24"
   },
   {
+   "name": "Дръм и Басс Лавина w/ SHY FX & RAGE",
+   "venue": "Студио Орфей",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-12T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/drum-i-bass-lavina-w-shy-fx-rage-8883",
+   "src": "bilet",
+   "addr": "ж.к. Изгрев, бул. “Самоков” 60, 1113 София"
+  },
+  {
+   "name": "Аз рисувам като ... Едгар Дега - ателие за деца",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-13T14:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-edgar-dega-atelie-za-detsa-8850",
+   "src": "bilet",
+   "addr": "ул. Оборище 73"
+  },
+  {
+   "name": "Работилница Коледа около масата✨",
+   "venue": "Pi Point",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-13T17:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleda-okolo-masata-9280",
+   "src": "bilet",
+   "addr": "ул. „Цар Самуил“ №70"
+  },
+  {
+   "name": "Аз рисувам като ... Едгар Дега - ателие за възрастни",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-13T17:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-edgar-dega-atelie-za-vuzrastni-8851",
+   "src": "bilet",
+   "addr": "ул. Оборище 73"
+  },
+  {
+   "name": "СЕКС И ДРАМА Live",
+   "venue": "City Stage",
+   "lat": 42.6847601,
+   "lon": 23.3189417,
+   "cap": 500,
+   "start": "2026-12-13T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/seks-i-drama-live-9048",
+   "src": "bilet",
+   "addr": "Национален дворец на културата, пл. „България“ 1"
+  },
+  {
+   "name": "SODA SUNDAYS x SILVER IVANOV",
+   "venue": "Bar Soda",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-13T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/soda-sundays-x-silver-ivanov-9375",
+   "src": "bilet",
+   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
+  },
+  {
+   "name": "Нощта на Гетсби @Pineapple Express 13/12/2026",
+   "venue": "Bar Pineapple Express",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-13T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/noshtta-na-getsbi-at-pineapple-express-13122026-9344",
+   "src": "bilet",
+   "addr": "София Център, ул. 6-ти септември, 1000 София"
+  },
+  {
+   "name": "SA-ROC LIVE 13/12/2026 @ Malkata Tekila Sofia",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-13T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/sa-roc-live-13122026-at-malkata-tekila-sofia-9295",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "Работилница Голямото Коледно картичкоправене",
+   "venue": "Канава Арт Студио",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-14T18:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-golamoto-koledno-kartichkopravene-9067",
+   "src": "bilet",
+   "addr": "ул. „Любен Каравелов“ 14"
+  },
+  {
    "name": "30 artists Live Band at Club Mixtape 5 / 14.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -343,6 +343,17 @@
    "url": "https://www.bilet.bg/bg/events/molets-zhar-ndk-2102-9217",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
+  },
+  {
+   "name": "TARJA: FRISSON LIVE 2027 - Sofia",
+   "venue": "Зала Христо Ботев Студентски Град",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-03-18T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/tarja-frisson-live-2027-sofia-8439",
+   "src": "bilet",
+   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
   },
   {
    "name": "Chris Norman Live Sofia",
