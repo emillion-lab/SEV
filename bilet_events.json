@@ -1,19 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-05T22:46:01.956017",
+ "generated": "2026-12-06T13:45:25.209141",
  "count": 36,
  "events": [
-  {
-   "name": "Christmas Wine Market 2026",
-   "venue": "Централен Военен Клуб",
-   "lat": 42.6952364,
-   "lon": 23.32991,
-   "cap": 500,
-   "start": "2026-12-06T12:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/christmas-wine-market-2026-8939",
-   "src": "bilet",
-   "addr": "бул. Цар Освободител 7"
-  },
   {
    "name": "BLVKCAT at Soda, Sunday event",
    "venue": "Bar Soda",
@@ -277,6 +266,17 @@
    "url": "https://www.bilet.bg/bg/events/30-artists-live-band-at-club-mixtape-5-1412-9174",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "Работилница Коледен венец",
+   "venue": "Канава Арт Студио",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-16T18:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleden-venets-9068",
+   "src": "bilet",
+   "addr": "ул. „Любен Каравелов“ 14"
   },
   {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
