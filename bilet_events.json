@@ -1,19 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-06T13:45:25.209141",
+ "generated": "2026-12-06T22:52:23.658791",
  "count": 36,
  "events": [
-  {
-   "name": "BLVKCAT at Soda, Sunday event",
-   "venue": "Bar Soda",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-06T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/blvkcat-at-soda-sunday-event-9327",
-   "src": "bilet",
-   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
-  },
   {
    "name": "FLIPP FILES movie premiere / Club Mixtape 5 / 07.12",
    "venue": "Mixtape 5",
@@ -57,17 +46,6 @@
    "url": "https://www.bilet.bg/bg/events/8-mi-dekemvri-studentski-praznik-natfiz-9337",
    "src": "bilet",
    "addr": "Бул. Цар Освободител №10"
-  },
-  {
-   "name": "Театърът на твоята история",
-   "venue": "Арт зала Хайтов",
-   "lat": 42.6753427,
-   "lon": 23.3575957,
-   "cap": 500,
-   "start": "2026-12-09T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/teaturut-na-tvoata-istoria-9265",
-   "src": "bilet",
-   "addr": "ул. Ю. Гагарин 7"
   },
   {
    "name": "Dinner with a Spark by Singles of Sofia",
@@ -277,6 +255,28 @@
    "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleden-venets-9068",
    "src": "bilet",
    "addr": "ул. „Любен Каравелов“ 14"
+  },
+  {
+   "name": "Коледно бизнес нетуъркинг парти",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2026-12-16T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koledno-biznes-netuurking-parti-9374",
+   "src": "bilet",
+   "addr": "НДК, бул. „България“ 2, 1463 София"
+  },
+  {
+   "name": "Писателско соаре „Мастило и мечти“ - 16.12",
+   "venue": "Мечталище",
+   "lat": 42.6708452,
+   "lon": 23.3237069,
+   "cap": 500,
+   "start": "2026-12-16T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/pisatelsko-soare-mastilo-i-mechti-1612-8650",
+   "src": "bilet",
+   "addr": "Център гр. Лозенец, ул. \"Трепетлика\" 12, 1407 София"
   },
   {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
