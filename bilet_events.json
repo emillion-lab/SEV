@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-06T22:52:23.658791",
- "count": 36,
+ "generated": "2026-12-07T15:47:34.324240",
+ "count": 41,
  "events": [
   {
    "name": "FLIPP FILES movie premiere / Club Mixtape 5 / 07.12",
@@ -26,6 +26,17 @@
    "addr": "пл. „България“ №1"
   },
   {
+   "name": "Разходка с Коледно Влакче София 08.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-08T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0812-9403",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
    "name": "Lusine \"Lou\" Gevorkyan | Коледен концерт в София",
    "venue": "клуб Паве",
    "lat": null,
@@ -46,6 +57,17 @@
    "url": "https://www.bilet.bg/bg/events/8-mi-dekemvri-studentski-praznik-natfiz-9337",
    "src": "bilet",
    "addr": "Бул. Цар Освободител №10"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 09.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-09T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0912-9404",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Dinner with a Spark by Singles of Sofia",
@@ -70,6 +92,28 @@
    "addr": "ул. Ангел Кънчев 1"
   },
   {
+   "name": "Разходка с Коледно Влакче София 10.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-10T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1012-9405",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 11.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-11T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1112-9406",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
    "name": "ГАЛ САСОН за астрологичните аспекти на 2027 година: обзорна лекция, упражнения, практики",
    "venue": "Български културен център",
    "lat": null,
@@ -79,6 +123,17 @@
    "url": "https://www.bilet.bg/bg/events/gal-sason-za-astrologichnite-aspekti-na-2027-godina-obzorna-lektsia-uprazhnenia-praktiki-9147",
    "src": "bilet",
    "addr": "София Център, ул. \"Веслец\" 13, 1000 София"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 12.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-12T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1212-9407",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "BEAUTY SPA DAY – Време е Да Се Погрижим За Себе Си!",
@@ -147,6 +202,17 @@
    "addr": "ж.к. Изгрев, бул. “Самоков” 60, 1113 София"
   },
   {
+   "name": "Разходка с Коледно Влакче София 13.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-13T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1312-9408",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
    "name": "Аз рисувам като ... Едгар Дега - ателие за деца",
    "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
    "lat": null,
@@ -191,17 +257,6 @@
    "addr": "Национален дворец на културата, пл. „България“ 1"
   },
   {
-   "name": "SODA SUNDAYS x SILVER IVANOV",
-   "venue": "Bar Soda",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-13T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/soda-sundays-x-silver-ivanov-9375",
-   "src": "bilet",
-   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
-  },
-  {
    "name": "Нощта на Гетсби @Pineapple Express 13/12/2026",
    "venue": "Bar Pineapple Express",
    "lat": null,
@@ -222,6 +277,17 @@
    "url": "https://www.bilet.bg/bg/events/sa-roc-live-13122026-at-malkata-tekila-sofia-9295",
    "src": "bilet",
    "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 14.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-14T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1412-9409",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Работилница Голямото Коледно картичкоправене",
@@ -246,39 +312,6 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
-   "name": "Работилница Коледен венец",
-   "venue": "Канава Арт Студио",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-16T18:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleden-venets-9068",
-   "src": "bilet",
-   "addr": "ул. „Любен Каравелов“ 14"
-  },
-  {
-   "name": "Коледно бизнес нетуъркинг парти",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2026-12-16T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koledno-biznes-netuurking-parti-9374",
-   "src": "bilet",
-   "addr": "НДК, бул. „България“ 2, 1463 София"
-  },
-  {
-   "name": "Писателско соаре „Мастило и мечти“ - 16.12",
-   "venue": "Мечталище",
-   "lat": 42.6708452,
-   "lon": 23.3237069,
-   "cap": 500,
-   "start": "2026-12-16T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/pisatelsko-soare-mastilo-i-mechti-1612-8650",
-   "src": "bilet",
-   "addr": "Център гр. Лозенец, ул. \"Трепетлика\" 12, 1407 София"
-  },
-  {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -301,6 +334,17 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "OGI 23 LIVE - Бар Петък - 27.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-27T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/ogi-23-live-bar-petuk-27122026-9262",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
    "name": "D2 на живо в клуб Mixtape 5 / 28.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -310,6 +354,17 @@
    "url": "https://www.bilet.bg/bg/events/d2-na-zhivo-v-klub-mixtape-5-2812-8965",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "New Year’s All Stars",
+   "venue": "Théatro отсам канала",
+   "lat": 42.6873,
+   "lon": 23.3452,
+   "cap": 600,
+   "start": "2026-12-31T20:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/new-years-all-stars-9242",
+   "src": "bilet",
+   "addr": "ул. \"Върбица\" 12"
   },
   {
    "name": "BLVKCAT & WORLD UP pres. NEW YEAR CARNIVAL 2027 @ Pirotska 5",
@@ -323,6 +378,17 @@
    "addr": "Център, ул. Пиротска 5"
   },
   {
+   "name": "Дани Илиева – „Ще целуна ли“ | Концерт-промоция на първия албум",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-01-22T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dani-ilieva-shte-tseluna-li-kontsert-promotsia-na-purvia-album-9336",
+   "src": "bilet",
+   "addr": "НДК, бул. България 1, 1000 София"
+  },
+  {
    "name": "Disney - ФАНТАЗИЯ - Концерт на живо",
    "venue": "НДК",
    "lat": 42.6866,
@@ -334,26 +400,15 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "Молец - \"ЖАР\" -  НДК - 21.02.",
+   "name": "Молец - \"ЖАР\" -  НДК - 22.02.",
    "venue": "НДК",
    "lat": 42.6866,
    "lon": 23.319,
    "cap": 3380,
-   "start": "2027-02-21T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/molets-zhar-ndk-2102-9217",
+   "start": "2027-02-22T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/molets-zhar-ndk-2202-9373",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
-  },
-  {
-   "name": "TARJA: FRISSON LIVE 2027 - Sofia",
-   "venue": "Зала Христо Ботев Студентски Град",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-03-18T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/tarja-frisson-live-2027-sofia-8439",
-   "src": "bilet",
-   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
   },
   {
    "name": "Chris Norman Live Sofia",
