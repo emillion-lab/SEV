@@ -1,13 +1,13 @@
-run: 2026-12-04T05:50:51.058726+00:00
-eventim api p1 fail: <HTTPError 400: 'Bad Request'>
-eventim api p1 fail: <HTTPError 400: 'Bad Request'>
-  [www.eventim.bg -> proxy]
+run: 2026-12-07T16:48:51.868820+00:00
+eventim api p1 fail: <HTTPError 403: 'Forbidden'>
+eventim api p1 fail: <HTTPError 403: 'Forbidden'>
+eventim html p1 fail: <HTTPError 520: '<none>'>
 eventim: 0
-  ndk: 2026-12-05T19:00 | 16:00ч.
-  ndk: 2026-12-06T19:00 | Литературен клуб "Перото"
-  ndk: 2026-12-04T19:00 | Проект на цигуларя Васко Василев – концерти
-  ndk: 2026-12-04T19:00 | "Лешникотрошачката"
-ndk: 17
+  ndk: 2026-12-08T19:00 | Фоайета на етажи от 0 до 4
+  ndk: 2026-12-08T19:00 | Перото
+  ndk: 2026-12-07T19:00 | Chicago TCE Live - Sofia
+  ndk: 2026-12-07T19:00 | ВЪЗРОЖДЕНСКИ РАЗКАЗИ – СПЕКТАКЪЛ НА АНСАМБЪЛ 
+ndk: 19
   arena: 2026-11-28T20:00 | 01.11.2027 DREAM THEATER
   arena: 2025-12-19T20:00 | Видео
 arena: 37
@@ -18,5 +18,5 @@ theatre: 0
 локални try fail: Exception('body too small: 376b')
 локални try fail: Exception('body too small: 364b')
 локални: 0
-merge: 37 прието, 8 минали, 9 след хоризонта
-✅ OK: 61 събития (37 с гео), източници: ['arena', 'bilet', 'ndk']
+merge: 40 прието, 7 минали, 9 след хоризонта
+✅ OK: 61 събития (40 с гео), източници: ['arena', 'bilet', 'ndk']
