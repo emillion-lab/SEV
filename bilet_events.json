@@ -1,30 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-07T16:48:51.801815",
- "count": 41,
+ "generated": "2026-12-08T05:13:29.185807",
+ "count": 40,
  "events": [
-  {
-   "name": "FLIPP FILES movie premiere / Club Mixtape 5 / 07.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-07T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/flipp-files-movie-premiere-club-mixtape-5-0712-9139",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "Chicago TCE  Live - Sofia",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2026-12-07T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/chicago-tce-live-sofia-8337",
-   "src": "bilet",
-   "addr": "пл. „България“ №1"
-  },
   {
    "name": "Разходка с Коледно Влакче София 08.12",
    "venue": " София Ал. Невски ",
@@ -310,6 +288,17 @@
    "url": "https://www.bilet.bg/bg/events/30-artists-live-band-at-club-mixtape-5-1412-9174",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 15.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-15T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1512-9413",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
