@@ -1,41 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-09T01:58:34.673217",
+ "generated": "2026-12-09T18:07:14.533920",
  "count": 42,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 09.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-09T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0912-9404",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
-  {
-   "name": "Dinner with a Spark by Singles of Sofia",
-   "venue": "Savage Garden",
-   "lat": 42.670225,
-   "lon": 23.291788,
-   "cap": 500,
-   "start": "2026-12-09T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/dinner-with-a-spark-by-singles-of-sofia-9293",
-   "src": "bilet",
-   "addr": "ул. „Пирински проход“ 61A"
-  },
-  {
-   "name": "APOLLO BROWN & SKYZOO // LUXURY TAX [LIVE] @ Malkata Tekila Sofia 09/12/2026",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-09T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/apollo-brown-skyzoo-luxury-tax-live-at-malkata-tekila-sofia-09122026-8916",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
   {
    "name": "Разходка с Коледно Влакче София 10.12",
    "venue": " София Ал. Невски ",
@@ -79,17 +46,6 @@
    "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1212-9407",
    "src": "bilet",
    "addr": " София ул. Ал. Невски "
-  },
-  {
-   "name": "BEAUTY SPA DAY – Време е Да Се Погрижим За Себе Си!",
-   "venue": "Южен Парк  - Гоце Делчев бл. 102",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-12T12:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/beauty-spa-day-vreme-e-da-se-pogrizhim-za-sebe-si-9227",
-   "src": "bilet",
-   "addr": "Южен Парк  - Гоце Делчев бл. 102"
   },
   {
    "name": "🛸 ДА НАПРАВИМ НАЙ-ГОЛЕМИЯ ХАНДПАН КРЪГ - С БЪНИ / bunyverse",
@@ -288,6 +244,50 @@
    "url": "https://www.bilet.bg/bg/events/koledno-biznes-netuurking-parti-9374",
    "src": "bilet",
    "addr": "НДК, бул. „България“ 2, 1463 София"
+  },
+  {
+   "name": "Писателско соаре „Мастило и мечти“ - 16.12",
+   "venue": "Мечталище",
+   "lat": 42.6708452,
+   "lon": 23.3237069,
+   "cap": 500,
+   "start": "2026-12-16T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/pisatelsko-soare-mastilo-i-mechti-1612-8650",
+   "src": "bilet",
+   "addr": "Център гр. Лозенец, ул. \"Трепетлика\" 12, 1407 София"
+  },
+  {
+   "name": "ЕЛЕМЕНТАРНА ТЕОРИЯ 16/12/2026 @ Malkata Tekila Sofia",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-16T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/elementarna-teoria-16122026-at-malkata-tekila-sofia-9257",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "ГОЛЯМОТО ПАРТИ на малките фирми",
+   "venue": "Клуб Грамофон",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-16T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/golamoto-parti-na-malkite-firmi-9164",
+   "src": "bilet",
+   "addr": "Център, ул. Будапеща 6"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 17.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-17T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1712-9415",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "SATURDAY AFTERNOON PARTY w/ Митко Павлов - Бар Петък - 19.12.2026",
