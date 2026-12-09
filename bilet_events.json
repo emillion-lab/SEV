@@ -1,41 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-08T05:13:29.185807",
- "count": 40,
+ "generated": "2026-12-09T01:58:34.673217",
+ "count": 42,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 08.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-08T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0812-9403",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
-  {
-   "name": "Lusine \"Lou\" Gevorkyan | Коледен концерт в София",
-   "venue": "клуб Паве",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-08T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/lusine-lou-gevorkyan-koleden-kontsert-v-sofia-8751",
-   "src": "bilet",
-   "addr": "пл. Славейков 4"
-  },
-  {
-   "name": "8-ми ДЕКЕМВРИ СТУДЕНТСКИ ПРАЗНИК НАТФИЗ🍾",
-   "venue": "Клуб ОБЛК",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-08T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/8-mi-dekemvri-studentski-praznik-natfiz-9337",
-   "src": "bilet",
-   "addr": "Бул. Цар Освободител №10"
-  },
   {
    "name": "Разходка с Коледно Влакче София 09.12",
    "venue": " София Ал. Невски ",
@@ -224,17 +191,6 @@
    "addr": "ул. Оборище 73"
   },
   {
-   "name": "СЕКС И ДРАМА Live",
-   "venue": "City Stage",
-   "lat": 42.6847601,
-   "lon": 23.3189417,
-   "cap": 500,
-   "start": "2026-12-13T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/seks-i-drama-live-9048",
-   "src": "bilet",
-   "addr": "Национален дворец на културата, пл. „България“ 1"
-  },
-  {
    "name": "Нощта на Гетсби @Pineapple Express 13/12/2026",
    "venue": "Bar Pineapple Express",
    "lat": null,
@@ -301,6 +257,61 @@
    "addr": " София ул. Ал. Невски "
   },
   {
+   "name": "Разходка с Коледно Влакче София 16.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-16T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1612-9414",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Работилница Коледен венец",
+   "venue": "Канава Арт Студио",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-16T18:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleden-venets-9068",
+   "src": "bilet",
+   "addr": "ул. „Любен Каравелов“ 14"
+  },
+  {
+   "name": "Коледно бизнес нетуъркинг парти",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2026-12-16T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koledno-biznes-netuurking-parti-9374",
+   "src": "bilet",
+   "addr": "НДК, бул. „България“ 2, 1463 София"
+  },
+  {
+   "name": "SATURDAY AFTERNOON PARTY w/ Митко Павлов - Бар Петък - 19.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-19T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/saturday-afternoon-party-w-mitko-pavlov-bar-petuk-19122026-9209",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-22T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/boro-purvi-live-bar-petuk-22122026-9275",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -345,6 +356,17 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "HUG OR HANDSHAKE LIVE - Бар Петък - 28.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-28T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/hug-or-handshake-live-bar-petuk-28122026-9331",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
    "name": "New Year’s All Stars",
    "venue": "Théatro отсам канала",
    "lat": 42.6873,
@@ -365,6 +387,17 @@
    "url": "https://www.bilet.bg/bg/events/blvkcat-world-up-pres-new-year-carnival-2027-at-pirotska-5-8972",
    "src": "bilet",
    "addr": "Център, ул. Пиротска 5"
+  },
+  {
+   "name": "DOBS LIVE - Бар Петък - 16.01.2027",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2027-01-16T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dobs-live-bar-petuk-16012027-9357",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Дани Илиева – „Ще целуна ли“ | Концерт-промоция на първия албум",
@@ -389,6 +422,17 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
+   "name": "5-минутният презентатор - обучение за тийнейджъри",
+   "venue": "Hyperspace Social Tech Hub",
+   "lat": 42.6923927,
+   "lon": 23.3125831,
+   "cap": 500,
+   "start": "2027-01-31T10:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/5-minutniat-prezentator-obuchenie-za-tiyneydzhuri-9392",
+   "src": "bilet",
+   "addr": "ул. \"20-ти април\" 13"
+  },
+  {
    "name": "Молец - \"ЖАР\" -  НДК - 22.02.",
    "venue": "НДК",
    "lat": 42.6866,
@@ -409,28 +453,6 @@
    "url": "https://www.bilet.bg/bg/events/chris-norman-live-sofia-8264",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
-  },
-  {
-   "name": "DiziCon 2027",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2027-04-17T09:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/dizicon-2027-9202",
-   "src": "bilet",
-   "addr": "пл. „България“ №1"
-  },
-  {
-   "name": "16 Horsepower Live In Sofia/Threechords",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-04-28T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/16-horsepower-live-in-sofiathreechords-8979",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "Disrupt Sofia vol. 8 \"Common Sense\"",
