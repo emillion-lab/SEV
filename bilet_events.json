@@ -1,19 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-09T18:07:14.533920",
- "count": 42,
+ "generated": "2026-12-10T19:55:51.203087",
+ "count": 46,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 10.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-10T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1012-9405",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
   {
    "name": "Разходка с Коледно Влакче София 11.12",
    "venue": " София Ал. Невски ",
@@ -46,6 +35,17 @@
    "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1212-9407",
    "src": "bilet",
    "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "BEAUTY SPA DAY – Време е Да Се Погрижим За Себе Си!",
+   "venue": "Южен Парк  - Гоце Делчев бл. 102",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-12T12:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/beauty-spa-day-vreme-e-da-se-pogrizhim-za-sebe-si-9227",
+   "src": "bilet",
+   "addr": "Южен Парк  - Гоце Делчев бл. 102"
   },
   {
    "name": "🛸 ДА НАПРАВИМ НАЙ-ГОЛЕМИЯ ХАНДПАН КРЪГ - С БЪНИ / bunyverse",
@@ -90,17 +90,6 @@
    "url": "https://www.bilet.bg/bg/events/koleden-handpan-kontsert-2026-handpan-collective-9269",
    "src": "bilet",
    "addr": "ул. Сердика 24"
-  },
-  {
-   "name": "Дръм и Басс Лавина w/ SHY FX & RAGE",
-   "venue": "Студио Орфей",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-12T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/drum-i-bass-lavina-w-shy-fx-rage-8883",
-   "src": "bilet",
-   "addr": "ж.к. Изгрев, бул. “Самоков” 60, 1113 София"
   },
   {
    "name": "Разходка с Коледно Влакче София 13.12",
@@ -290,15 +279,59 @@
    "addr": " София ул. Ал. Невски "
   },
   {
-   "name": "SATURDAY AFTERNOON PARTY w/ Митко Павлов - Бар Петък - 19.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
+   "name": "Работилница Коледен венец",
+   "venue": "Канава Арт Студио",
+   "lat": null,
+   "lon": null,
    "cap": 500,
-   "start": "2026-12-19T18:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/saturday-afternoon-party-w-mitko-pavlov-bar-petuk-19122026-9209",
+   "start": "2026-12-17T18:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleden-venets-9296",
    "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+   "addr": "ул. „Любен Каравелов“ 14"
+  },
+  {
+   "name": "Коледа след полунощ",
+   "venue": "НАТФИЗ",
+   "lat": 42.69235,
+   "lon": 23.326063,
+   "cap": 500,
+   "start": "2026-12-17T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koleda-sled-polunosht-9252",
+   "src": "bilet",
+   "addr": "София Център, ул. Георги С. Раковски, 1000 София"
+  },
+  {
+   "name": "JERU THE DAMAJA LIVE 17/12/2026 @ Malkata Tekila Sofia",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-17T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/jeru-the-damaja-live-17122026-at-malkata-tekila-sofia-9316",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "Eva Lea + DJ MQW live @TELL ME",
+   "venue": "Tell Me Bar",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-17T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/eva-lea-dj-mqw-live-at-tell-me-9387",
+   "src": "bilet",
+   "addr": "България, София Център, ул. \"Иван Вазов\" 12, 1000 София"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 18.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-18T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1812-9416",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
@@ -409,6 +442,17 @@
    "url": "https://www.bilet.bg/bg/events/dani-ilieva-shte-tseluna-li-kontsert-promotsia-na-purvia-album-9336",
    "src": "bilet",
    "addr": "НДК, бул. България 1, 1000 София"
+  },
+  {
+   "name": "Ritual For Yourself",
+   "venue": "София, бул. Гоце Делчев 102Б",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-23T15:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/ritual-for-yourself-9451",
+   "src": "bilet",
+   "addr": "София, бул. Гоце Делчев 102Б"
   },
   {
    "name": "Disney - ФАНТАЗИЯ - Концерт на живо",
