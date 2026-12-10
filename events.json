@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T16:48:51.868820+00:00",
- "count": 61,
+ "generated": "2026-12-10T20:43:53.531234+00:00",
+ "count": 66,
  "sources_ok": [
   "arena",
   "bilet",
@@ -8,84 +8,12 @@
  ],
  "events": [
   {
-   "name": "Джузепе Торнаторе: Ново кино „Парадизо“ | Nuovo Cinema Paradiso (1988)",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-07T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "ВЪЗРОЖДЕНСКИ РАЗКАЗИ – СПЕКТАКЪЛ НА АНСАМБЪЛ ЧИНАРИ",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-07T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Chicago TCE Live - Sofia",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-07T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "FLIPP FILES movie premiere / Club Mixtape 5 / 07.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-07T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/flipp-files-movie-premiere-club-mixtape-5-0712-9139",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "Последни публикации",
-   "venue": "Арена 8888 София",
-   "lat": 42.67137,
-   "lon": 23.36932,
-   "cap": 12000,
-   "start": "2026-12-07T20:00:00+03:00",
-   "url": "",
-   "src": "arena"
-  },
-  {
-   "name": "Chicago TCE  Live - Sofia",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2026-12-07T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/chicago-tce-live-sofia-8337",
-   "src": "bilet",
-   "addr": "пл. „България“ №1"
-  },
-  {
    "name": "Фоайета на етажи от 0 до 4",
    "venue": "НДК Зала 1",
    "lat": 42.6847,
    "lon": 23.3188,
    "cap": 3380,
-   "start": "2026-12-08T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Перото",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-08T19:00:00+03:00",
+   "start": "2026-12-10T19:00:00+03:00",
    "url": "",
    "src": "ndk"
   },
@@ -95,101 +23,9 @@
    "lat": 42.6847,
    "lon": 23.3188,
    "cap": 3380,
-   "start": "2026-12-08T19:00:00+03:00",
+   "start": "2026-12-10T19:00:00+03:00",
    "url": "",
    "src": "ndk"
-  },
-  {
-   "name": "Представяне на сборник „Не се гаси…“",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-08T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Оливър Стоун: The Doors (1991)",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-08T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Спектакъл „ПоетитеLive“",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-08T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Перото",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-09T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "40. КИНОМАНИЯ | ДЕБЮТЪТ",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-09T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Представяне на „Пари, банкови кредити и икономически цикли“",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-09T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "„Срам вкъщи“ – стендъп комедия с Капитана, Кючуков и Донски",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-09T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Dinner with a Spark by Singles of Sofia",
-   "venue": "Savage Garden",
-   "lat": 42.670225,
-   "lon": 23.291788,
-   "cap": 500,
-   "start": "2026-12-09T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/dinner-with-a-spark-by-singles-of-sofia-9293",
-   "src": "bilet",
-   "addr": "ул. „Пирински проход“ 61A"
-  },
-  {
-   "name": "APOLLO BROWN & SKYZOO // LUXURY TAX [LIVE] @ Malkata Tekila Sofia 09/12/2026",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-09T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/apollo-brown-skyzoo-luxury-tax-live-at-malkata-tekila-sofia-09122026-8916",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
   },
   {
    "name": "Обучение за издателства по ThinkPub",
@@ -202,17 +38,17 @@
    "src": "ndk"
   },
   {
-   "name": "K-Pop Forever",
-   "venue": "Арена 8888 София",
-   "lat": 42.67137,
-   "lon": 23.36932,
-   "cap": 12000,
-   "start": "2026-12-10T20:00:00+03:00",
+   "name": "Перото",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-11T19:00:00+03:00",
    "url": "",
-   "src": "arena"
+   "src": "ndk"
   },
   {
-   "name": "Перото",
+   "name": "„Вестиж: между тишината“ – благотворителен поетичен спектакъл",
    "venue": "НДК Зала 1",
    "lat": 42.6847,
    "lon": 23.3188,
@@ -243,15 +79,74 @@
    "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
-   "name": "СЕКС И ДРАМА Live",
-   "venue": "City Stage",
-   "lat": 42.6847601,
-   "lon": 23.3189417,
-   "cap": 500,
+   "name": "Перото",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-12T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Премиера на „Докато чакам да порасна“ от Петя Арнаудова",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-12T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "„12 коледни подаръка в приказен 12-ти час“",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-12T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Концерт на Иво Димчев – „ОФ50“",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-12T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Група „Акага“ – 35 г. – концерт",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
    "start": "2026-12-13T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/seks-i-drama-live-9048",
-   "src": "bilet",
-   "addr": "Национален дворец на културата, пл. „България“ 1"
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Скритите съкровища на Двореца",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-13T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "„Музеят“ – балетно-театрален спектакъл от деца за деца",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-13T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
   },
   {
    "name": "SA-ROC LIVE 13/12/2026 @ Malkata Tekila Sofia",
@@ -263,6 +158,36 @@
    "url": "https://www.bilet.bg/bg/events/sa-roc-live-13122026-at-malkata-tekila-sofia-9295",
    "src": "bilet",
    "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "Перото",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-14T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Джон Касаветис: Жена под влияние (1974)",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-14T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Представяне на „Свят за обичане… продължението“ от Лияна Панделиева",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-14T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
   },
   {
    "name": "30 artists Live Band at Club Mixtape 5 / 14.12",
@@ -286,6 +211,50 @@
    "src": "arena"
   },
   {
+   "name": "Коледно бизнес нетуъркинг парти",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2026-12-16T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koledno-biznes-netuurking-parti-9374",
+   "src": "bilet",
+   "addr": "НДК, бул. „България“ 2, 1463 София"
+  },
+  {
+   "name": "Писателско соаре „Мастило и мечти“ - 16.12",
+   "venue": "Мечталище",
+   "lat": 42.6708452,
+   "lon": 23.3237069,
+   "cap": 500,
+   "start": "2026-12-16T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/pisatelsko-soare-mastilo-i-mechti-1612-8650",
+   "src": "bilet",
+   "addr": "Център гр. Лозенец, ул. \"Трепетлика\" 12, 1407 София"
+  },
+  {
+   "name": "ЕЛЕМЕНТАРНА ТЕОРИЯ 16/12/2026 @ Malkata Tekila Sofia",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-16T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/elementarna-teoria-16122026-at-malkata-tekila-sofia-9257",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "Коледа след полунощ",
+   "venue": "НАТФИЗ",
+   "lat": 42.69235,
+   "lon": 23.326063,
+   "cap": 500,
+   "start": "2026-12-17T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koleda-sled-polunosht-9252",
+   "src": "bilet",
+   "addr": "София Център, ул. Георги С. Раковски, 1000 София"
+  },
+  {
    "name": "ВРЕМЕ Е ЗА ДЕСИ СЛАВА",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -296,6 +265,17 @@
    "src": "arena"
   },
   {
+   "name": "JERU THE DAMAJA LIVE 17/12/2026 @ Malkata Tekila Sofia",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-17T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/jeru-the-damaja-live-17122026-at-malkata-tekila-sofia-9316",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
    "name": "Hapoel IBI Tel Aviv vs. Zalgiris Kaunas",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -304,6 +284,17 @@
    "start": "2026-12-20T20:00:00+03:00",
    "url": "",
    "src": "arena"
+  },
+  {
+   "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-22T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/boro-purvi-live-bar-petuk-22122026-9275",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
@@ -348,6 +339,17 @@
    "url": "https://www.bilet.bg/bg/events/d2-na-zhivo-v-klub-mixtape-5-2812-8965",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "HUG OR HANDSHAKE LIVE - Бар Петък - 28.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-28T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/hug-or-handshake-live-bar-petuk-28122026-9331",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Hapoel IBI Tel Aviv vs. Partizan Mozzart Bet Belgrade",
@@ -402,6 +404,17 @@
    "src": "arena"
   },
   {
+   "name": "DOBS LIVE - Бар Петък - 16.01.2027",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2027-01-16T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dobs-live-bar-petuk-16012027-9357",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
    "name": "Hapoel IBI Tel Aviv vs. Valencia Basket",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -442,6 +455,17 @@
    "start": "2027-01-25T20:00:00+03:00",
    "url": "",
    "src": "arena"
+  },
+  {
+   "name": "5-минутният презентатор - обучение за тийнейджъри",
+   "venue": "Hyperspace Social Tech Hub",
+   "lat": 42.6923927,
+   "lon": 23.3125831,
+   "cap": 500,
+   "start": "2027-01-31T10:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/5-minutniat-prezentator-obuchenie-za-tiyneydzhuri-9392",
+   "src": "bilet",
+   "addr": "ул. \"20-ти април\" 13"
   },
   {
    "name": "STOITCHKOV THE SHOW",
@@ -490,6 +514,26 @@
    "lat": 42.67137,
    "lon": 23.36932,
    "cap": 12000,
+   "start": "2027-03-09T20:00:00+03:00",
+   "url": "",
+   "src": "arena"
+  },
+  {
+   "name": "Последни публикации",
+   "venue": "Арена 8888 София",
+   "lat": 42.67137,
+   "lon": 23.36932,
+   "cap": 12000,
+   "start": "2027-03-09T20:00:00+03:00",
+   "url": "",
+   "src": "arena"
+  },
+  {
+   "name": "Андре Рийо André Rieu втора дата",
+   "venue": "Арена 8888 София",
+   "lat": 42.67137,
+   "lon": 23.36932,
+   "cap": 12000,
    "start": "2027-03-10T20:00:00+03:00",
    "url": "",
    "src": "arena"
@@ -521,6 +565,36 @@
    "lon": 23.36932,
    "cap": 12000,
    "start": "2027-03-14T20:00:00+03:00",
+   "url": "",
+   "src": "arena"
+  },
+  {
+   "name": "НОВО",
+   "venue": "Арена 8888 София",
+   "lat": 42.67137,
+   "lon": 23.36932,
+   "cap": 12000,
+   "start": "2027-03-15T20:00:00+03:00",
+   "url": "",
+   "src": "arena"
+  },
+  {
+   "name": "МЕДИ",
+   "venue": "Арена 8888 София",
+   "lat": 42.67137,
+   "lon": 23.36932,
+   "cap": 12000,
+   "start": "2027-03-15T20:00:00+03:00",
+   "url": "",
+   "src": "arena"
+  },
+  {
+   "name": "09.03.2027 Андре Рийо обявяви втори концерт",
+   "venue": "Арена 8888 София",
+   "lat": 42.67137,
+   "lon": 23.36932,
+   "cap": 12000,
+   "start": "2027-03-15T20:00:00+03:00",
    "url": "",
    "src": "arena"
   },
@@ -576,17 +650,6 @@
    "src": "arena"
   },
   {
-   "name": "DiziCon 2027",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2027-04-17T09:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/dizicon-2027-9202",
-   "src": "bilet",
-   "addr": "пл. „България“ №1"
-  },
-  {
    "name": "Hapoel IBI Tel Aviv vs. Crvena Zvezda Meridianbet Belgrade",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -605,17 +668,6 @@
    "start": "2027-04-24T20:00:00+03:00",
    "url": "",
    "src": "arena"
-  },
-  {
-   "name": "16 Horsepower Live In Sofia/Threechords",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-04-28T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/16-horsepower-live-in-sofiathreechords-8979",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "ФИКИ - PRIME",

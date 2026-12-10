@@ -1,16 +1,16 @@
-run: 2026-12-07T16:48:51.868820+00:00
-eventim api p1 fail: <HTTPError 403: 'Forbidden'>
-eventim api p1 fail: <HTTPError 403: 'Forbidden'>
-eventim html p1 fail: <HTTPError 520: '<none>'>
+run: 2026-12-10T20:43:53.531234+00:00
+eventim api p1 fail: <HTTPError 400: 'Bad Request'>
+eventim api p1 fail: <HTTPError 400: 'Bad Request'>
+  [www.eventim.bg -> proxy]
 eventim: 0
-  ndk: 2026-12-08T19:00 | Фоайета на етажи от 0 до 4
-  ndk: 2026-12-08T19:00 | Перото
-  ndk: 2026-12-07T19:00 | Chicago TCE Live - Sofia
-  ndk: 2026-12-07T19:00 | ВЪЗРОЖДЕНСКИ РАЗКАЗИ – СПЕКТАКЪЛ НА АНСАМБЪЛ 
+  ndk: 2026-12-10T19:00 | Фоайета на етажи от 0 до 4
+  ndk: 2026-12-11T19:00 | Перото
+  ndk: 2026-12-10T19:00 | Софийски международен панаир на книгата
+  ndk: 2026-12-10T19:00 | Обучение за издателства по ThinkPub
 ndk: 19
-  arena: 2026-11-28T20:00 | 01.11.2027 DREAM THEATER
+  arena: 2027-03-15T20:00 | НОВО
   arena: 2025-12-19T20:00 | Видео
-arena: 37
+arena: 40
   theatre day0: 0 представления
   theatre day1: 0 представления
 theatre: 0
@@ -18,5 +18,5 @@ theatre: 0
 локални try fail: Exception('body too small: 376b')
 локални try fail: Exception('body too small: 364b')
 локални: 0
-merge: 40 прието, 7 минали, 9 след хоризонта
-✅ OK: 61 събития (40 с гео), източници: ['arena', 'bilet', 'ndk']
+merge: 43 прието, 7 минали, 9 след хоризонта
+✅ OK: 66 събития (43 с гео), източници: ['arena', 'bilet', 'ndk']
