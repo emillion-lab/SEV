@@ -1,74 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-12T19:52:46.959074",
+ "generated": "2026-12-13T19:18:01.659186",
  "count": 45,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 13.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-13T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1312-9408",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
-  {
-   "name": "Аз рисувам като ... Едгар Дега - ателие за деца",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-13T14:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-edgar-dega-atelie-za-detsa-8850",
-   "src": "bilet",
-   "addr": "ул. Оборище 73"
-  },
-  {
-   "name": "Работилница Коледа около масата✨",
-   "venue": "Pi Point",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-13T17:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleda-okolo-masata-9280",
-   "src": "bilet",
-   "addr": "ул. „Цар Самуил“ №70"
-  },
-  {
-   "name": "Аз рисувам като ... Едгар Дега - ателие за възрастни",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-13T17:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-edgar-dega-atelie-za-vuzrastni-8851",
-   "src": "bilet",
-   "addr": "ул. Оборище 73"
-  },
-  {
-   "name": "Нощта на Гетсби @Pineapple Express 13/12/2026",
-   "venue": "Bar Pineapple Express",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-13T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/noshtta-na-getsbi-at-pineapple-express-13122026-9344",
-   "src": "bilet",
-   "addr": "София Център, ул. 6-ти септември, 1000 София"
-  },
-  {
-   "name": "SA-ROC LIVE 13/12/2026 @ Malkata Tekila Sofia",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-13T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/sa-roc-live-13122026-at-malkata-tekila-sofia-9295",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
   {
    "name": "Разходка с Коледно Влакче София 14.12",
    "venue": " София Ал. Невски ",
@@ -268,6 +202,17 @@
    "addr": "Петте кьошета, пл. „Възраждане“"
   },
   {
+   "name": "SIMETRIA & TAKING OVER | Christmas Lovers",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-18T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/simetria-taking-over-christmas-lovers-9379",
+   "src": "bilet",
+   "addr": "София Център, ул. Генерал Гурко 16, 1000 София"
+  },
+  {
    "name": "DUNA pres. NEEL [Spazio Disponibile] at CLUB MESMERIC",
    "venue": "Club Mesmeric",
    "lat": null,
@@ -312,6 +257,17 @@
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
+   "name": "🎄 Коледно парти за банкери, финтех, финансисти и приятели | WIBF Bulgaria",
+   "venue": "Клуб Грамофон",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-19T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koledno-parti-za-bankeri-finteh-finansisti-i-priateli-wibf-bulgaria-9315",
+   "src": "bilet",
+   "addr": "Център, ул. Будапеща 6"
+  },
+  {
    "name": "\"ПРОЛУКАТА\"- Драмеди Тийнс",
    "venue": "Арт зала Хайтов",
    "lat": 42.6753427,
@@ -321,6 +277,50 @@
    "url": "https://www.bilet.bg/bg/events/prolukata-dramedi-tiyns-8727",
    "src": "bilet",
    "addr": "ул. Ю. Гагарин 7"
+  },
+  {
+   "name": "Freakdale | Single promo @ club OBLK",
+   "venue": "Клуб ОБЛК",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-19T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/freakdale-single-promo-at-club-oblk-9107",
+   "src": "bilet",
+   "addr": "Бул. Цар Освободител №10"
+  },
+  {
+   "name": "Miguel Invites: Neonlight (Blackout) + Special Guest: COOH",
+   "venue": "Club Mesmeric",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-19T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/miguel-invites-neonlight-blackout-special-guest-cooh-9346",
+   "src": "bilet",
+   "addr": "София Център, ул. Фритьоф Нансен 25 София"
+  },
+  {
+   "name": "REPLAY UNWRAPPED @CLUB STROEJA Sofia",
+   "venue": "Клуб Строежа",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-19T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/replay-unwrapped-at-club-stroeja-sofia-9391",
+   "src": "bilet",
+   "addr": "София Център, улица „Георги С. Раковски“ 116, 1000 София"
+  },
+  {
+   "name": "GTA PARTY | Чистилището",
+   "venue": "Чистилището",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-19T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/gta-party-chistilishteto-9240",
+   "src": "bilet",
+   "addr": "кв. Орландовци, ул. „Индустриална“ № 7"
   },
   {
    "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
