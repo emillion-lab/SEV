@@ -1,41 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-13T19:18:01.659186",
+ "generated": "2026-12-14T21:14:47.593016",
  "count": 45,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 14.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-14T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1412-9409",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
-  {
-   "name": "Работилница Голямото Коледно картичкоправене",
-   "venue": "Канава Арт Студио",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-14T18:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-golamoto-koledno-kartichkopravene-9067",
-   "src": "bilet",
-   "addr": "ул. „Любен Каравелов“ 14"
-  },
-  {
-   "name": "30 artists Live Band at Club Mixtape 5 / 14.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-14T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/30-artists-live-band-at-club-mixtape-5-1412-9174",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
   {
    "name": "Разходка с Коледно Влакче София 15.12",
    "venue": " София Ал. Невски ",
@@ -202,17 +169,6 @@
    "addr": "Петте кьошета, пл. „Възраждане“"
   },
   {
-   "name": "SIMETRIA & TAKING OVER | Christmas Lovers",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-18T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/simetria-taking-over-christmas-lovers-9379",
-   "src": "bilet",
-   "addr": "София Център, ул. Генерал Гурко 16, 1000 София"
-  },
-  {
    "name": "DUNA pres. NEEL [Spazio Disponibile] at CLUB MESMERIC",
    "venue": "Club Mesmeric",
    "lat": null,
@@ -323,6 +279,39 @@
    "addr": "кв. Орландовци, ул. „Индустриална“ № 7"
   },
   {
+   "name": "Seen X-MASS",
+   "venue": "Купе",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-19T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/seen-x-mass-9422",
+   "src": "bilet",
+   "addr": "Славянска 8"
+  },
+  {
+   "name": "Коледа с HOT POP!",
+   "venue": "FOMO the club",
+   "lat": 42.695525,
+   "lon": 23.3231306,
+   "cap": 500,
+   "start": "2026-12-19T23:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koleda-s-hot-pop-9370",
+   "src": "bilet",
+   "addr": "Хотел Рила, София Център, ул. Позитано"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 20.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-20T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2012-9418",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
    "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -409,6 +398,17 @@
    "url": "https://www.bilet.bg/bg/events/blvkcat-world-up-pres-new-year-carnival-2027-at-pirotska-5-8972",
    "src": "bilet",
    "addr": "Център, ул. Пиротска 5"
+  },
+  {
+   "name": "Happy New Year//Gravity Bar",
+   "venue": "Gravity bar",
+   "lat": 42.6975117,
+   "lon": 23.3261987,
+   "cap": 500,
+   "start": "2026-12-31T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/happy-new-yeargravity-bar-9153",
+   "src": "bilet",
+   "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
