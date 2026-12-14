@@ -1,14 +1,14 @@
-run: 2026-12-10T20:43:53.531234+00:00
-eventim api p1 fail: <HTTPError 400: 'Bad Request'>
-eventim api p1 fail: <HTTPError 400: 'Bad Request'>
-  [www.eventim.bg -> proxy]
+run: 2026-12-14T22:12:55.287644+00:00
+eventim api p1 fail: <HTTPError 403: 'Forbidden'>
+eventim api p1 fail: <HTTPError 403: 'Forbidden'>
+eventim html p1 fail: <HTTPError 520: '<none>'>
 eventim: 0
-  ndk: 2026-12-10T19:00 | Фоайета на етажи от 0 до 4
-  ndk: 2026-12-11T19:00 | Перото
-  ndk: 2026-12-10T19:00 | Софийски международен панаир на книгата
-  ndk: 2026-12-10T19:00 | Обучение за издателства по ThinkPub
-ndk: 19
-  arena: 2027-03-15T20:00 | НОВО
+  ndk: 2026-12-14T19:00 | Перото
+  ndk: 2026-12-15T19:00 | Перото
+  ndk: 2026-12-14T19:00 | Джон Касаветис: Жена под влияние (1974)
+  ndk: 2026-12-14T19:00 | Представяне на „Свят за обичане… продължениет
+ndk: 17
+  arena: 2027-03-09T20:00 | НОВО
   arena: 2025-12-19T20:00 | Видео
 arena: 40
   theatre day0: 0 представления
@@ -18,5 +18,5 @@ theatre: 0
 локални try fail: Exception('body too small: 376b')
 локални try fail: Exception('body too small: 364b')
 локални: 0
-merge: 43 прието, 7 минали, 9 след хоризонта
-✅ OK: 66 събития (43 с гео), източници: ['arena', 'bilet', 'ndk']
+merge: 41 прието, 7 минали, 9 след хоризонта
+✅ OK: 68 събития (41 с гео), източници: ['arena', 'bilet', 'ndk']
