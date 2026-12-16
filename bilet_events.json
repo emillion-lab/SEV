@@ -1,19 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-14T22:12:55.203622",
- "count": 45,
+ "generated": "2026-12-16T00:34:36.898773",
+ "count": 46,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 15.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-15T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1512-9413",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
   {
    "name": "Разходка с Коледно Влакче София 16.12",
    "venue": " София Ал. Невски ",
@@ -202,17 +191,6 @@
    "addr": "София Център, ул. Генерал Гурко 16, 1000 София"
   },
   {
-   "name": "SATURDAY AFTERNOON PARTY w/ Митко Павлов - Бар Петък - 19.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-19T18:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/saturday-afternoon-party-w-mitko-pavlov-bar-petuk-19122026-9209",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
-  {
    "name": "🎄 Коледно парти за банкери, финтех, финансисти и приятели | WIBF Bulgaria",
    "venue": "Клуб Грамофон",
    "lat": null,
@@ -279,17 +257,6 @@
    "addr": "кв. Орландовци, ул. „Индустриална“ № 7"
   },
   {
-   "name": "Seen X-MASS",
-   "venue": "Купе",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-19T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/seen-x-mass-9422",
-   "src": "bilet",
-   "addr": "Славянска 8"
-  },
-  {
    "name": "Коледа с HOT POP!",
    "venue": "FOMO the club",
    "lat": 42.695525,
@@ -310,6 +277,28 @@
    "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2012-9418",
    "src": "bilet",
    "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Gen Z Art Cafe ОТВАРЯ ВРАТИ!",
+   "venue": "Gen Z Art Cafe & Karaoke Bar",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-20T12:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/gen-z-art-cafe-otvara-vrati-9450",
+   "src": "bilet",
+   "addr": "ул. „Университетски парк“ №7"
+  },
+  {
+   "name": "LET IT GROOVE - Коледният спектакъл на VS DANCE",
+   "venue": "Пиротска 5",
+   "lat": 42.6987,
+   "lon": 23.3195,
+   "cap": 600,
+   "start": "2026-12-20T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/let-it-groove-koledniat-spektakul-na-vs-dance-9248",
+   "src": "bilet",
+   "addr": "Център, ул. Пиротска 5"
   },
   {
    "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
@@ -411,6 +400,17 @@
    "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
+   "name": "NYE 2027 - Бар Петък - 31.12.2026",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/nye-2027-bar-petuk-31122026-9393",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -464,6 +464,17 @@
    "url": "https://www.bilet.bg/bg/events/5-minutniat-prezentator-obuchenie-za-tiyneydzhuri-9392",
    "src": "bilet",
    "addr": "ул. \"20-ти април\" 13"
+  },
+  {
+   "name": "Гостоприемно лидерство: на прага на нови идеи и действия",
+   "venue": "Международно Висше Бизнес Училище",
+   "lat": 42.6558468,
+   "lon": 23.3180412,
+   "cap": 500,
+   "start": "2027-02-11T14:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/gostopriemno-liderstvo-na-praga-na-novi-idei-i-deystvia-9472",
+   "src": "bilet",
+   "addr": " ул. Винсент ван Гог 7"
   },
   {
    "name": "Молец - \"ЖАР\" -  НДК - 22.02.",
