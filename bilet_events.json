@@ -1,19 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-16T00:34:36.898773",
- "count": 46,
+ "generated": "2026-12-16T15:31:16.909871",
+ "count": 47,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 16.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-16T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1612-9414",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
   {
    "name": "Работилница Коледен венец",
    "venue": "Канава Арт Студио",
@@ -290,6 +279,17 @@
    "addr": "ул. „Университетски парк“ №7"
   },
   {
+   "name": "Forgive Me Monday!",
+   "venue": "Bar Soda",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-20T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/forgive-me-monday-9371",
+   "src": "bilet",
+   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
+  },
+  {
    "name": "LET IT GROOVE - Коледният спектакъл на VS DANCE",
    "venue": "Пиротска 5",
    "lat": 42.6987,
@@ -488,6 +488,17 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
+   "name": "Energy Matrix",
+   "venue": "Интер Експо Център",
+   "lat": 42.652,
+   "lon": 23.376,
+   "cap": 3000,
+   "start": "2027-02-25T10:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/energy-matrix-9475",
+   "src": "bilet",
+   "addr": "бул. Цариградско шосе 147"
+  },
+  {
    "name": "Chris Norman Live Sofia",
    "venue": "НДК",
    "lat": 42.6866,
@@ -499,15 +510,15 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "Disrupt Sofia vol. 8 \"Common Sense\"",
-   "venue": "Зала Академик",
-   "lat": 42.668,
-   "lon": 23.352,
-   "cap": 1200,
-   "start": "2027-06-03T18:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/disrupt-sofia-vol-8-common-sense-9243",
+   "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-04-24T13:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/golemite-chudesata-v-nas-s-megi-dimcheva-i-madlen-algafari-9470",
    "src": "bilet",
-   "addr": "Студентски Комплекс, улица \"Академик Стефан Младенов\" 3"
+   "addr": "пл. „България“ №1"
   }
  ]
 }
