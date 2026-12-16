@@ -1,63 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-16T15:31:16.909871",
- "count": 47,
+ "generated": "2026-12-16T23:10:22.895007",
+ "count": 46,
  "events": [
-  {
-   "name": "Работилница Коледен венец",
-   "venue": "Канава Арт Студио",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-16T18:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleden-venets-9068",
-   "src": "bilet",
-   "addr": "ул. „Любен Каравелов“ 14"
-  },
-  {
-   "name": "Коледно бизнес нетуъркинг парти",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2026-12-16T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koledno-biznes-netuurking-parti-9374",
-   "src": "bilet",
-   "addr": "НДК, бул. „България“ 2, 1463 София"
-  },
-  {
-   "name": "Писателско соаре „Мастило и мечти“ - 16.12",
-   "venue": "Мечталище",
-   "lat": 42.6708452,
-   "lon": 23.3237069,
-   "cap": 500,
-   "start": "2026-12-16T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/pisatelsko-soare-mastilo-i-mechti-1612-8650",
-   "src": "bilet",
-   "addr": "Център гр. Лозенец, ул. \"Трепетлика\" 12, 1407 София"
-  },
-  {
-   "name": "ЕЛЕМЕНТАРНА ТЕОРИЯ 16/12/2026 @ Malkata Tekila Sofia",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-16T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/elementarna-teoria-16122026-at-malkata-tekila-sofia-9257",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
-  {
-   "name": "ГОЛЯМОТО ПАРТИ на малките фирми",
-   "venue": "Клуб Грамофон",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-16T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/golamoto-parti-na-malkite-firmi-9164",
-   "src": "bilet",
-   "addr": "Център, ул. Будапеща 6"
-  },
   {
    "name": "Разходка с Коледно Влакче София 17.12",
    "venue": " София Ал. Невски ",
@@ -290,6 +235,17 @@
    "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
   },
   {
+   "name": "INSPIRED SONGS Wladigeroff Brothers and Friends",
+   "venue": "Чехословашки клуб",
+   "lat": 42.6930494,
+   "lon": 23.337049,
+   "cap": 500,
+   "start": "2026-12-20T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/inspired-songs-wladigeroff-brothers-and-friends-9376",
+   "src": "bilet",
+   "addr": "София Център, ул. Кракра 15, 1504 София"
+  },
+  {
    "name": "LET IT GROOVE - Коледният спектакъл на VS DANCE",
    "venue": "Пиротска 5",
    "lat": 42.6987,
@@ -299,6 +255,39 @@
    "url": "https://www.bilet.bg/bg/events/let-it-groove-koledniat-spektakul-na-vs-dance-9248",
    "src": "bilet",
    "addr": "Център, ул. Пиротска 5"
+  },
+  {
+   "name": "PIF на живо / \"Горим\" - Концерт в памет на Димо / Club Mixtape 5 / 20.12",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2026-12-20T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/pif-na-zhivo-gorim-kontsert-v-pamet-na-dimo-club-mixtape-5-2012-9255",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 21.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-21T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2112-9412",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 22.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-22T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2212-9428",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
@@ -433,17 +422,6 @@
    "addr": "НДК, бул. България 1, 1000 София"
   },
   {
-   "name": "Ritual For Yourself",
-   "venue": "София, бул. Гоце Делчев 102Б",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-01-23T15:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/ritual-for-yourself-9451",
-   "src": "bilet",
-   "addr": "София, бул. Гоце Делчев 102Б"
-  },
-  {
    "name": "Disney - ФАНТАЗИЯ - Концерт на живо",
    "venue": "НДК",
    "lat": 42.6866,
@@ -497,6 +475,17 @@
    "url": "https://www.bilet.bg/bg/events/energy-matrix-9475",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
+  },
+  {
+   "name": "Diversity Icebreaker®. Разчупване на ледовете: Съвместна работа в условия на различия",
+   "venue": "Международно Висше Бизнес Училище",
+   "lat": 42.6558468,
+   "lon": 23.3180412,
+   "cap": 500,
+   "start": "2027-03-10T14:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/diversity-icebreaker-razchupvane-na-ledovete-suvmestna-rabota-v-uslovia-na-razlichia-9477",
+   "src": "bilet",
+   "addr": " ул. Винсент ван Гог 7"
   },
   {
    "name": "Chris Norman Live Sofia",
