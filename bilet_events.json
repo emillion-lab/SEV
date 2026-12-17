@@ -1,19 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-16T23:10:22.895007",
+ "generated": "2026-12-17T11:06:11.383739",
  "count": 46,
  "events": [
-  {
-   "name": "Разходка с Коледно Влакче София 17.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-17T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1712-9415",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
-  },
   {
    "name": "Работилница Коледен венец",
    "venue": "Канава Арт Студио",
@@ -299,6 +288,17 @@
    "url": "https://www.bilet.bg/bg/events/boro-purvi-live-bar-petuk-22122026-9275",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 23.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-23T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2312-9429",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
