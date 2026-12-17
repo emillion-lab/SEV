@@ -1,41 +1,8 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-17T11:31:27.815541",
- "count": 46,
+ "generated": "2026-12-17T20:40:34.323195",
+ "count": 44,
  "events": [
-  {
-   "name": "Работилница Коледен венец",
-   "venue": "Канава Арт Студио",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-17T18:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/rabotilnitsa-koleden-venets-9296",
-   "src": "bilet",
-   "addr": "ул. „Любен Каравелов“ 14"
-  },
-  {
-   "name": "Коледа след полунощ",
-   "venue": "НАТФИЗ",
-   "lat": 42.69235,
-   "lon": 23.326063,
-   "cap": 500,
-   "start": "2026-12-17T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koleda-sled-polunosht-9252",
-   "src": "bilet",
-   "addr": "София Център, ул. Георги С. Раковски, 1000 София"
-  },
-  {
-   "name": "JERU THE DAMAJA LIVE 17/12/2026 @ Malkata Tekila Sofia",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-17T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/jeru-the-damaja-live-17122026-at-malkata-tekila-sofia-9316",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
   {
    "name": "Eva Lea + DJ MQW live @TELL ME",
    "venue": "Tell Me Bar",
@@ -301,6 +268,17 @@
    "addr": " София ул. Ал. Невски "
   },
   {
+   "name": "Разходка с Коледно Влакче София 24.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-24T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2412-9430",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -433,17 +411,6 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "5-минутният презентатор - обучение за тийнейджъри",
-   "venue": "Hyperspace Social Tech Hub",
-   "lat": 42.6923927,
-   "lon": 23.3125831,
-   "cap": 500,
-   "start": "2027-01-31T10:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/5-minutniat-prezentator-obuchenie-za-tiyneydzhuri-9392",
-   "src": "bilet",
-   "addr": "ул. \"20-ти април\" 13"
-  },
-  {
    "name": "Гостоприемно лидерство: на прага на нови идеи и действия",
    "venue": "Международно Висше Бизнес Училище",
    "lat": 42.6558468,
@@ -508,6 +475,17 @@
    "url": "https://www.bilet.bg/bg/events/golemite-chudesata-v-nas-s-megi-dimcheva-i-madlen-algafari-9470",
    "src": "bilet",
    "addr": "пл. „България“ №1"
+  },
+  {
+   "name": "Next Level HR 2027: The Human Dilemma",
+   "venue": "Интер Експо Център",
+   "lat": 42.652,
+   "lon": 23.376,
+   "cap": 3000,
+   "start": "2027-05-18T10:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
+   "src": "bilet",
+   "addr": "бул. Цариградско шосе 147"
   }
  ]
 }
