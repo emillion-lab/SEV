@@ -1,29 +1,18 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-17T20:40:34.323195",
+ "generated": "2026-12-18T10:41:07.039580",
  "count": 44,
  "events": [
   {
-   "name": "Eva Lea + DJ MQW live @TELL ME",
-   "venue": "Tell Me Bar",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-17T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/eva-lea-dj-mqw-live-at-tell-me-9387",
+   "name": "Ледена пързалка  Стара Загора",
+   "venue": "Стадион Васил Левски",
+   "lat": 42.6879,
+   "lon": 23.3396,
+   "cap": 43000,
+   "start": "2026-12-16T10:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
-   "addr": "България, София Център, ул. \"Иван Вазов\" 12, 1000 София"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 18.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-18T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-1812-9416",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
+   "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
   },
   {
    "name": "Hardcore X-mass 2026",
@@ -398,6 +387,17 @@
    "url": "https://www.bilet.bg/bg/events/dani-ilieva-shte-tseluna-li-kontsert-promotsia-na-purvia-album-9336",
    "src": "bilet",
    "addr": "НДК, бул. България 1, 1000 София"
+  },
+  {
+   "name": "Ritual For Yourself",
+   "venue": "София, бул. Гоце Делчев 102Б",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-23T15:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/ritual-for-yourself-9451",
+   "src": "bilet",
+   "addr": "София, бул. Гоце Делчев 102Б"
   },
   {
    "name": "Disney - ФАНТАЗИЯ - Концерт на живо",
