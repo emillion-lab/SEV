@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-18T10:41:07.039580",
- "count": 44,
+ "generated": "2026-12-18T20:39:34.866691",
+ "count": 45,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -24,17 +24,6 @@
    "url": "https://www.bilet.bg/bg/events/hardcore-x-mass-2026-9325",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "LAST-MINUTE Tram Party",
-   "venue": "пл. „Възраждане“",
-   "lat": 42.7832898,
-   "lon": 23.3900966,
-   "cap": 500,
-   "start": "2026-12-18T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/last-minute-tram-party-9446",
-   "src": "bilet",
-   "addr": "Петте кьошета, пл. „Възраждане“"
   },
   {
    "name": "DUNA pres. NEEL [Spazio Disponibile] at CLUB MESMERIC",
@@ -123,17 +112,6 @@
    "url": "https://www.bilet.bg/bg/events/replay-unwrapped-at-club-stroeja-sofia-9391",
    "src": "bilet",
    "addr": "София Център, улица „Георги С. Раковски“ 116, 1000 София"
-  },
-  {
-   "name": "GTA PARTY | Чистилището",
-   "venue": "Чистилището",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-19T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/gta-party-chistilishteto-9240",
-   "src": "bilet",
-   "addr": "кв. Орландовци, ул. „Индустриална“ № 7"
   },
   {
    "name": "Коледа с HOT POP!",
@@ -266,6 +244,39 @@
    "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2412-9430",
    "src": "bilet",
    "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 25.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-25T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2512-9431",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 26.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-26T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2612-9432",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "КОЛЕДНО ПАРТИ  Kottarashky Sando и Wladigeroff Brothers",
+   "venue": "Чехословашки клуб",
+   "lat": 42.6930494,
+   "lon": 23.337049,
+   "cap": 500,
+   "start": "2026-12-26T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koledno-parti-kottarashky-sando-i-wladigeroff-brothers-9377",
+   "src": "bilet",
+   "addr": "София Център, ул. Кракра 15, 1504 София"
   },
   {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
