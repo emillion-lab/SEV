@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-19T10:12:21.168165",
- "count": 43,
+ "generated": "2026-12-19T19:55:01.364749",
+ "count": 44,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,61 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "BLVKCAT pres. Christmas Rooftop w/ PEPPOU , NYE pre-party @ Networking premium",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-19T14:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/blvkcat-pres-christmas-rooftop-w-peppou-nye-pre-party-at-networking-premium-9427",
-   "src": "bilet",
-   "addr": "София Център, ул. Генерал Гурко 16, 1000 София"
-  },
-  {
-   "name": "SATURDAY AFTERNOON PARTY w/ Митко Павлов - Бар Петък - 19.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-19T18:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/saturday-afternoon-party-w-mitko-pavlov-bar-petuk-19122026-9209",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
-  {
-   "name": "🎄 Коледно парти за банкери, финтех, финансисти и приятели | WIBF Bulgaria",
-   "venue": "Клуб Грамофон",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-19T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koledno-parti-za-bankeri-finteh-finansisti-i-priateli-wibf-bulgaria-9315",
-   "src": "bilet",
-   "addr": "Център, ул. Будапеща 6"
-  },
-  {
-   "name": "\"ПРОЛУКАТА\"- Драмеди Тийнс",
-   "venue": "Арт зала Хайтов",
-   "lat": 42.6753427,
-   "lon": 23.3575957,
-   "cap": 500,
-   "start": "2026-12-19T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/prolukata-dramedi-tiyns-8727",
-   "src": "bilet",
-   "addr": "ул. Ю. Гагарин 7"
-  },
-  {
-   "name": "Freakdale | Single promo @ club OBLK",
-   "venue": "Клуб ОБЛК",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-19T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/freakdale-single-promo-at-club-oblk-9107",
-   "src": "bilet",
-   "addr": "Бул. Цар Освободител №10"
   },
   {
    "name": "Miguel Invites: Neonlight (Blackout) + Special Guest: COOH",
@@ -268,6 +213,50 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "LAST-MINUTE CHRISTMAS Party",
+   "venue": "One Gallery",
+   "lat": 42.695371,
+   "lon": 23.3269568,
+   "cap": 500,
+   "start": "2026-12-26T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/last-minute-christmas-party-9478",
+   "src": "bilet",
+   "addr": "ул. \"Дякон Игнатий\" 1, 1000 София Център"
+  },
+  {
+   "name": "Nєхt ➱ CHRISTIAN CRAKEN & PHOENIX MOVEMENT AT CLWD Sofia - 26 DEC",
+   "venue": "CLWD",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-26T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/njeht-christian-craken-phoenix-movement-at-clwd-sofia-26-dec-9287",
+   "src": "bilet",
+   "addr": "София Център, ул. Шипка 6"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 27.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-27T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2712-9433",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Dead Man's Hat | Video Promo + Acoustic Live",
+   "venue": "клуб Паве",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-27T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dead-mans-hat-video-promo-acoustic-live-9411",
+   "src": "bilet",
+   "addr": "пл. Славейков 4"
+  },
+  {
    "name": "ORATNITZA LIVE at Club Mixtape 5 / 27.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -279,6 +268,17 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "РУШИ | 27.12 | Малката Текила София",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-27T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rushi-2712-malkata-tekila-sofia-9148",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
    "name": "OGI 23 LIVE - Бар Петък - 27.12.2026",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -288,6 +288,17 @@
    "url": "https://www.bilet.bg/bg/events/ogi-23-live-bar-petuk-27122026-9262",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 28.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-28T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2812-9435",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "D2 на живо в клуб Mixtape 5 / 28.12",
