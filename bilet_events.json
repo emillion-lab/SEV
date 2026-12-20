@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-19T19:55:01.364749",
- "count": 44,
+ "generated": "2026-12-20T10:17:29.792195",
+ "count": 42,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,61 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Miguel Invites: Neonlight (Blackout) + Special Guest: COOH",
-   "venue": "Club Mesmeric",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-19T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/miguel-invites-neonlight-blackout-special-guest-cooh-9346",
-   "src": "bilet",
-   "addr": "София Център, ул. Фритьоф Нансен 25 София"
-  },
-  {
-   "name": "REPLAY UNWRAPPED @CLUB STROEJA Sofia",
-   "venue": "Клуб Строежа",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-19T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/replay-unwrapped-at-club-stroeja-sofia-9391",
-   "src": "bilet",
-   "addr": "София Център, улица „Георги С. Раковски“ 116, 1000 София"
-  },
-  {
-   "name": "Seen X-MASS",
-   "venue": "Купе",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-19T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/seen-x-mass-9422",
-   "src": "bilet",
-   "addr": "Славянска 8"
-  },
-  {
-   "name": "Коледа с HOT POP!",
-   "venue": "FOMO the club",
-   "lat": 42.695525,
-   "lon": 23.3231306,
-   "cap": 500,
-   "start": "2026-12-19T23:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koleda-s-hot-pop-9370",
-   "src": "bilet",
-   "addr": "Хотел Рила, София Център, ул. Позитано"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 20.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-20T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2012-9418",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Forgive Me Monday!",
@@ -321,6 +266,39 @@
    "url": "https://www.bilet.bg/bg/events/hug-or-handshake-live-bar-petuk-28122026-9331",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 29.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-29T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2912-9436",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "БАНСКИ На ЛАЛЕТА - 29.12 | 22:00",
+   "venue": "Carrusel Club",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-29T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/banski-na-laleta-2912-2200-9397",
+   "src": "bilet",
+   "addr": "Ул. Георги С. Раковски 108"
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 30.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-30T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-3012-9437",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "New Year’s All Stars",
