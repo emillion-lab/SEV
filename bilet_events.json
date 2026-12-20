@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-20T10:17:29.792195",
+ "generated": "2026-12-20T20:13:01.196110",
  "count": 42,
  "events": [
   {
@@ -24,39 +24,6 @@
    "url": "https://www.bilet.bg/bg/events/forgive-me-monday-9371",
    "src": "bilet",
    "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
-  },
-  {
-   "name": "INSPIRED SONGS Wladigeroff Brothers and Friends",
-   "venue": "Чехословашки клуб",
-   "lat": 42.6930494,
-   "lon": 23.337049,
-   "cap": 500,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/inspired-songs-wladigeroff-brothers-and-friends-9376",
-   "src": "bilet",
-   "addr": "София Център, ул. Кракра 15, 1504 София"
-  },
-  {
-   "name": "LET IT GROOVE - Коледният спектакъл на VS DANCE",
-   "venue": "Пиротска 5",
-   "lat": 42.6987,
-   "lon": 23.3195,
-   "cap": 600,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/let-it-groove-koledniat-spektakul-na-vs-dance-9248",
-   "src": "bilet",
-   "addr": "Център, ул. Пиротска 5"
-  },
-  {
-   "name": "PIF на живо / \"Горим\" - Концерт в памет на Димо / Club Mixtape 5 / 20.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-20T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/pif-na-zhivo-gorim-kontsert-v-pamet-na-dimo-club-mixtape-5-2012-9255",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "Разходка с Коледно Влакче София 21.12",
@@ -299,6 +266,39 @@
    "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-3012-9437",
    "src": "bilet",
    "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "Разходка с Коледно Влакче София 31.12",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-31T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-3112-9438",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
+   "name": "BABYLON Нова година като на кино",
+   "venue": "Дом на киното",
+   "lat": 42.7002409,
+   "lon": 23.3238314,
+   "cap": 500,
+   "start": "2026-12-31T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/babylon-nova-godina-kato-na-kino-9251",
+   "src": "bilet",
+   "addr": "ул. „Екзарх Йосиф“ 37"
+  },
+  {
+   "name": "Cabaret Red NYE 27",
+   "venue": "Концептуално пространство Дом",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-31T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/cabaret-red-nye-27-9434",
+   "src": "bilet",
+   "addr": "София Център, ул. \"Петър Парчевич\" 49, 1000 София"
   },
   {
    "name": "New Year’s All Stars",
