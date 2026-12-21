@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T11:31:27.869565+00:00",
- "count": 68,
+ "generated": "2026-12-21T12:48:42.540313+00:00",
+ "count": 62,
  "sources_ok": [
   "arena",
   "bilet",
@@ -8,217 +8,18 @@
  ],
  "events": [
   {
-   "name": "КОЛЕДНА ПЛЕТЕНИЦА-ПРЕДСТАВЯ ХОРЪТ НА СОФИЙСКИТЕ МОМЧЕТА И ФОЛКЛОРЕН ТАНЦОВ АНСАМБЪЛ БАЛКАН ПРИ НЧ ЦАР БОРИС III-1928",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-17T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Коледа след полунощ",
-   "venue": "НАТФИЗ",
-   "lat": 42.69235,
-   "lon": 23.326063,
-   "cap": 500,
-   "start": "2026-12-17T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koleda-sled-polunosht-9252",
+   "name": "Ледена пързалка  Стара Загора",
+   "venue": "Стадион Васил Левски",
+   "lat": 42.6879,
+   "lon": 23.3396,
+   "cap": 43000,
+   "start": "2026-12-16T10:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
-   "addr": "София Център, ул. Георги С. Раковски, 1000 София"
+   "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
   },
   {
-   "name": "JERU THE DAMAJA LIVE 17/12/2026 @ Malkata Tekila Sofia",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-17T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/jeru-the-damaja-live-17122026-at-malkata-tekila-sofia-9316",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
-  {
-   "name": "Hardcore X-mass 2026",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-18T18:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/hardcore-x-mass-2026-9325",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "Коледен концерт на ДВГ „Смехоранчета“",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-18T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "МИРО - Коледен концерт",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-18T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Принцесата и Свинарят",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-18T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "LAST-MINUTE Tram Party",
-   "venue": "пл. „Възраждане“",
-   "lat": 42.7832898,
-   "lon": 23.3900966,
-   "cap": 500,
-   "start": "2026-12-18T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/last-minute-tram-party-9446",
-   "src": "bilet",
-   "addr": "Петте кьошета, пл. „Възраждане“"
-  },
-  {
-   "name": "BLVKCAT pres. Christmas Rooftop w/ PEPPOU , NYE pre-party @ Networking premium",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-19T14:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/blvkcat-pres-christmas-rooftop-w-peppou-nye-pre-party-at-networking-premium-9427",
-   "src": "bilet",
-   "addr": "София Център, ул. Генерал Гурко 16, 1000 София"
-  },
-  {
-   "name": "КОНЦЕРТ НА ХОР \"ВАНЯ МОНЕВА\"  | НОВОГОДИШЕН МУЗИКАЛЕН ФЕСТИВАЛ",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-19T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Да танцуваме! – Коледен спектакъл на НУТИ",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-19T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "\"ПРОЛУКАТА\"- Драмеди Тийнс",
-   "venue": "Арт зала Хайтов",
-   "lat": 42.6753427,
-   "lon": 23.3575957,
-   "cap": 500,
-   "start": "2026-12-19T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/prolukata-dramedi-tiyns-8727",
-   "src": "bilet",
-   "addr": "ул. Ю. Гагарин 7"
-  },
-  {
-   "name": "Коледа с HOT POP!",
-   "venue": "FOMO the club",
-   "lat": 42.695525,
-   "lon": 23.3231306,
-   "cap": 500,
-   "start": "2026-12-19T23:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koleda-s-hot-pop-9370",
-   "src": "bilet",
-   "addr": "Хотел Рила, София Център, ул. Позитано"
-  },
-  {
-   "name": "Годишна продукция на балетна школа „Финес“",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "СЪКРОВИЩНИЦА ОТ ПЕСНИ | НОВОГОДИШЕН МУЗИКАЛЕН ФЕСТИВАЛ",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "„Една светлина\" - Коледна имерсивна гала със Соня Йончева и приятели",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "INSPIRED SONGS Wladigeroff Brothers and Friends",
-   "venue": "Чехословашки клуб",
-   "lat": 42.6930494,
-   "lon": 23.337049,
-   "cap": 500,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/inspired-songs-wladigeroff-brothers-and-friends-9376",
-   "src": "bilet",
-   "addr": "София Център, ул. Кракра 15, 1504 София"
-  },
-  {
-   "name": "LET IT GROOVE - Коледният спектакъл на VS DANCE",
-   "venue": "Пиротска 5",
-   "lat": 42.6987,
-   "lon": 23.3195,
-   "cap": 600,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/let-it-groove-koledniat-spektakul-na-vs-dance-9248",
-   "src": "bilet",
-   "addr": "Център, ул. Пиротска 5"
-  },
-  {
-   "name": "Hapoel IBI Tel Aviv vs. Zalgiris Kaunas",
-   "venue": "Арена 8888 София",
-   "lat": 42.67137,
-   "lon": 23.36932,
-   "cap": 12000,
-   "start": "2026-12-20T20:00:00+03:00",
-   "url": "",
-   "src": "arena"
-  },
-  {
-   "name": "PIF на живо / \"Горим\" - Концерт в памет на Димо / Club Mixtape 5 / 20.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-20T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/pif-na-zhivo-gorim-kontsert-v-pamet-na-dimo-club-mixtape-5-2012-9255",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "Спектакъл „Дядо Коледа Шоу“",
+   "name": "Централно фоайе",
    "venue": "НДК Зала 1",
    "lat": 42.6847,
    "lon": 23.3188,
@@ -233,7 +34,37 @@
    "lat": 42.6847,
    "lon": 23.3188,
    "cap": 3380,
-   "start": "2026-12-22T19:00:00+03:00",
+   "start": "2026-12-21T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Музикални пътеки",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-21T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Спектакъл „Дядо Коледа Шоу“",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-21T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Под прикритие 6 – Финалът на голям екран",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-21T19:00:00+03:00",
    "url": "",
    "src": "ndk"
   },
@@ -269,6 +100,27 @@
    "src": "ndk"
   },
   {
+   "name": "Home alone in concert",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-26T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "КОЛЕДНО ПАРТИ  Kottarashky Sando и Wladigeroff Brothers",
+   "venue": "Чехословашки клуб",
+   "lat": 42.6930494,
+   "lon": 23.337049,
+   "cap": 500,
+   "start": "2026-12-26T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/koledno-parti-kottarashky-sando-i-wladigeroff-brothers-9377",
+   "src": "bilet",
+   "addr": "София Център, ул. Кракра 15, 1504 София"
+  },
+  {
    "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -278,6 +130,17 @@
    "url": "https://www.bilet.bg/bg/events/kerana-i-kosmonavtite-na-zhivo-v-klub-mixtape-5-2612-9169",
    "src": "bilet",
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "LAST-MINUTE CHRISTMAS Party",
+   "venue": "One Gallery",
+   "lat": 42.695371,
+   "lon": 23.3269568,
+   "cap": 500,
+   "start": "2026-12-26T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/last-minute-christmas-party-9478",
+   "src": "bilet",
+   "addr": "ул. \"Дякон Игнатий\" 1, 1000 София Център"
   },
   {
    "name": "ORATNITZA LIVE at Club Mixtape 5 / 27.12",
@@ -291,6 +154,17 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
+   "name": "РУШИ | 27.12 | Малката Текила София",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-27T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rushi-2712-malkata-tekila-sofia-9148",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
    "name": "OGI 23 LIVE - Бар Петък - 27.12.2026",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -300,6 +174,16 @@
    "url": "https://www.bilet.bg/bg/events/ogi-23-live-bar-petuk-27122026-9262",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "Новогодишен оперетен бал",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-28T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
   },
   {
    "name": "D2 на живо в клуб Mixtape 5 / 28.12",
@@ -332,6 +216,27 @@
    "start": "2026-12-29T20:00:00+03:00",
    "url": "",
    "src": "arena"
+  },
+  {
+   "name": "New Year 2027 - BOOGIE WONDERLAND",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-31T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "BABYLON Нова година като на кино",
+   "venue": "Дом на киното",
+   "lat": 42.7002409,
+   "lon": 23.3238314,
+   "cap": 500,
+   "start": "2026-12-31T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/babylon-nova-godina-kato-na-kino-9251",
+   "src": "bilet",
+   "addr": "ул. „Екзарх Йосиф“ 37"
   },
   {
    "name": "New Year’s All Stars",
@@ -376,6 +281,46 @@
    "url": "https://www.bilet.bg/bg/events/nye-2027-bar-petuk-31122026-9393",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "Празничен новогодишен концерт",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-01T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Майкъл Уинтърботъм: „24 часа парти хора“ | 24 Hour Party People (2002)",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-02T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Lords of the Sound – The Music of Hans Zimmer",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-08T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Джим Хенсън: Лабиринт | Labyrinth (1986)",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-08T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
   },
   {
    "name": "Hapoel IBI Tel Aviv vs. Maccabi Rapyd Tel Aviv",
@@ -451,17 +396,6 @@
    "src": "arena"
   },
   {
-   "name": "5-минутният презентатор - обучение за тийнейджъри",
-   "venue": "Hyperspace Social Tech Hub",
-   "lat": 42.6923927,
-   "lon": 23.3125831,
-   "cap": 500,
-   "start": "2027-01-31T10:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/5-minutniat-prezentator-obuchenie-za-tiyneydzhuri-9392",
-   "src": "bilet",
-   "addr": "ул. \"20-ти април\" 13"
-  },
-  {
    "name": "STOITCHKOV THE SHOW",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -523,16 +457,6 @@
    "url": "https://www.bilet.bg/bg/events/energy-matrix-9475",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
-  },
-  {
-   "name": "НОВО",
-   "venue": "Арена 8888 София",
-   "lat": 42.67137,
-   "lon": 23.36932,
-   "cap": 12000,
-   "start": "2027-03-09T20:00:00+03:00",
-   "url": "",
-   "src": "arena"
   },
   {
    "name": "10 ГОДИНИ MBTxBM & GIO PIKA | TRAP VALENTINE",
@@ -687,6 +611,16 @@
    "src": "arena"
   },
   {
+   "name": "Lepa Brena",
+   "venue": "Арена 8888 София",
+   "lat": 42.67137,
+   "lon": 23.36932,
+   "cap": 12000,
+   "start": "2027-04-23T20:00:00+03:00",
+   "url": "",
+   "src": "arena"
+  },
+  {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
    "venue": "НДК",
    "lat": 42.6866,
@@ -698,16 +632,6 @@
    "addr": "пл. „България“ №1"
   },
   {
-   "name": "Lepa Brena",
-   "venue": "Арена 8888 София",
-   "lat": 42.67137,
-   "lon": 23.36932,
-   "cap": 12000,
-   "start": "2027-04-24T20:00:00+03:00",
-   "url": "",
-   "src": "arena"
-  },
-  {
    "name": "ФИКИ - PRIME",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -716,6 +640,17 @@
    "start": "2027-05-07T20:00:00+03:00",
    "url": "",
    "src": "arena"
+  },
+  {
+   "name": "Next Level HR 2027: The Human Dilemma",
+   "venue": "Интер Експо Център",
+   "lat": 42.652,
+   "lon": 23.376,
+   "cap": 3000,
+   "start": "2027-05-18T10:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
+   "src": "bilet",
+   "addr": "бул. Цариградско шосе 147"
   }
  ]
 }
