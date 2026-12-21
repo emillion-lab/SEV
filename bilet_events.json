@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-21T12:48:42.455400",
- "count": 40,
+ "generated": "2026-12-21T23:08:53.138060",
+ "count": 42,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -301,6 +301,17 @@
    "addr": "Център, ул. Пиротска 5"
   },
   {
+   "name": "Frat New Year 2027",
+   "venue": "Клуб ОБЛК",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-31T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/frat-new-year-2027-9410",
+   "src": "bilet",
+   "addr": "Бул. Цар Освободител №10"
+  },
+  {
    "name": "Happy New Year//Gravity Bar",
    "venue": "Gravity bar",
    "lat": 42.6975117,
@@ -332,6 +343,17 @@
    "url": "https://www.bilet.bg/bg/events/dobs-live-bar-petuk-16012027-9357",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "Любовно бинго  / 20.01.2027",
+   "venue": "Gravity bar",
+   "lat": 42.6975117,
+   "lon": 23.3261987,
+   "cap": 500,
+   "start": "2027-01-20T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/lubovno-bingo-20012027-9264",
+   "src": "bilet",
+   "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
    "name": "Дани Илиева – „Ще целуна ли“ | Концерт-промоция на първия албум",
