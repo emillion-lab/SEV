@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-20T20:13:01.196110",
- "count": 42,
+ "generated": "2026-12-21T12:02:06.513910",
+ "count": 40,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,28 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Forgive Me Monday!",
-   "venue": "Bar Soda",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-20T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/forgive-me-monday-9371",
-   "src": "bilet",
-   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 21.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-21T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2112-9412",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Разходка с Коледно Влакче София 22.12",
