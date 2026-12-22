@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-22T11:50:14.487965",
+ "generated": "2026-12-22T21:36:09.651224",
  "count": 43,
  "events": [
   {
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-22T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/boro-purvi-live-bar-petuk-22122026-9275",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Разходка с Коледно Влакче София 23.12",
@@ -312,15 +301,15 @@
    "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
-   "name": "София е измислица 2027 (New Year Party) @ Toplocentrala",
-   "venue": "Топлоцентрала",
-   "lat": 42.6800029,
-   "lon": 23.3155763,
-   "cap": 500,
-   "start": "2026-12-31T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/sofia-e-izmislitsa-2027-new-year-party-at-toplocentrala-9203",
+   "name": "NEW YEAR DANCE NIGHT with The Wonder Girls / Club Mixtape 5 / 31.12",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/new-year-dance-night-with-the-wonder-girls-club-mixtape-5-3112-9348",
    "src": "bilet",
-   "addr": "София, ул. \"Емил Берсински\" № 5"
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "NYE 2027 - Бар Петък - 31.12.2026",
@@ -420,6 +409,17 @@
    "url": "https://www.bilet.bg/bg/events/molets-zhar-ndk-2202-9373",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
+  },
+  {
+   "name": "ДИАНА LIVE - Бар Петък - 24.02.2027",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2027-02-24T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/diana-live-bar-petuk-24022027-9521",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Energy Matrix",
