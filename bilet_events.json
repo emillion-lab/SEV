@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-21T23:08:53.138060",
- "count": 42,
+ "generated": "2026-12-22T11:50:14.487965",
+ "count": 43,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 22.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-22T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2212-9428",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
@@ -323,6 +312,17 @@
    "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
+   "name": "София е измислица 2027 (New Year Party) @ Toplocentrala",
+   "venue": "Топлоцентрала",
+   "lat": 42.6800029,
+   "lon": 23.3155763,
+   "cap": 500,
+   "start": "2026-12-31T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/sofia-e-izmislitsa-2027-new-year-party-at-toplocentrala-9203",
+   "src": "bilet",
+   "addr": "София, ул. \"Емил Берсински\" № 5"
+  },
+  {
    "name": "NYE 2027 - Бар Петък - 31.12.2026",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -334,6 +334,28 @@
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
+   "name": "SHAME NEW YEAR Party",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "SODA // Happy New Year //",
+   "venue": "Bar Soda",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/soda-happy-new-year-9256",
+   "src": "bilet",
+   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
+  },
+  {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -343,17 +365,6 @@
    "url": "https://www.bilet.bg/bg/events/dobs-live-bar-petuk-16012027-9357",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
-  {
-   "name": "Любовно бинго  / 20.01.2027",
-   "venue": "Gravity bar",
-   "lat": 42.6975117,
-   "lon": 23.3261987,
-   "cap": 500,
-   "start": "2027-01-20T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/lubovno-bingo-20012027-9264",
-   "src": "bilet",
-   "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
    "name": "Дани Илиева – „Ще целуна ли“ | Концерт-промоция на първия албум",
