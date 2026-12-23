@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-23T11:41:21.979248",
- "count": 42,
+ "generated": "2026-12-23T21:25:53.884699",
+ "count": 44,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -290,6 +290,28 @@
    "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
+   "name": "Asia meets the Balkans NYE",
+   "venue": "Sky Bonsai Bar",
+   "lat": 42.625227,
+   "lon": 23.375121,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/asia-meets-the-balkans-nye-9455",
+   "src": "bilet",
+   "addr": "Crowne Plaza, ж.к. Младост 4 ,булевард Александър Малинов 111"
+  },
+  {
+   "name": "Blender Club New Year's Eve 2027 @ Чистилището",
+   "venue": "Чистилището",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/blender-club-new-years-eve-2027-at-chistilishteto-9399",
+   "src": "bilet",
+   "addr": "кв. Орландовци, ул. „Индустриална“ № 7"
+  },
+  {
    "name": "КЛУБ НЕДЕЛЯ | Нова Година на Домашно",
    "venue": "One Gallery",
    "lat": 42.695371,
@@ -321,17 +343,6 @@
    "url": "https://www.bilet.bg/bg/events/nye-2027-bar-petuk-31122026-9393",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
-  {
-   "name": "SHAME NEW YEAR Party",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
   },
   {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
@@ -387,6 +398,17 @@
    "url": "https://www.bilet.bg/bg/events/gostopriemno-liderstvo-na-praga-na-novi-idei-i-deystvia-9472",
    "src": "bilet",
    "addr": " ул. Винсент ван Гог 7"
+  },
+  {
+   "name": "11.02 | MUSIC IS ❤︎⁠ | INNERGLOW, GREESH, ABYSMATIC @ Mixtape 5",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2027-02-11T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/1102-music-is-innerglow-greesh-abysmatic-at-mixtape-5-9338",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "Молец - \"ЖАР\" -  НДК - 22.02.",
