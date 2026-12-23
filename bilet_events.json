@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-22T21:36:09.651224",
- "count": 43,
+ "generated": "2026-12-23T11:41:21.979248",
+ "count": 42,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 23.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-23T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2312-9429",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Разходка с Коледно Влакче София 24.12",
@@ -301,6 +290,17 @@
    "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
+   "name": "КЛУБ НЕДЕЛЯ | Нова Година на Домашно",
+   "venue": "One Gallery",
+   "lat": 42.695371,
+   "lon": 23.3269568,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/klub-nedela-nova-godina-na-domashno-9380",
+   "src": "bilet",
+   "addr": "ул. \"Дякон Игнатий\" 1, 1000 София Център"
+  },
+  {
    "name": "NEW YEAR DANCE NIGHT with The Wonder Girls / Club Mixtape 5 / 31.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -332,17 +332,6 @@
    "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
    "src": "bilet",
    "addr": "ул. Ангел Кънчев 1"
-  },
-  {
-   "name": "SODA // Happy New Year //",
-   "venue": "Bar Soda",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/soda-happy-new-year-9256",
-   "src": "bilet",
-   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
   },
   {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
