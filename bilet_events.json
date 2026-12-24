@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-23T21:25:53.884699",
+ "generated": "2026-12-24T11:44:59.363491",
  "count": 44,
  "events": [
   {
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 24.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-24T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2412-9430",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Разходка с Коледно Влакче София 25.12",
@@ -345,6 +334,17 @@
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
+   "name": "SHAME NEW YEAR Party",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -400,17 +400,6 @@
    "addr": " ул. Винсент ван Гог 7"
   },
   {
-   "name": "11.02 | MUSIC IS ❤︎⁠ | INNERGLOW, GREESH, ABYSMATIC @ Mixtape 5",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-02-11T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/1102-music-is-innerglow-greesh-abysmatic-at-mixtape-5-9338",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
    "name": "Молец - \"ЖАР\" -  НДК - 22.02.",
    "venue": "НДК",
    "lat": 42.6866,
@@ -464,6 +453,17 @@
    "url": "https://www.bilet.bg/bg/events/chris-norman-live-sofia-8264",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
+  },
+  {
+   "name": "IGORRR, SECRET CHIEFS 3 & FANGE live in Sofia",
+   "venue": "Пиротска 5",
+   "lat": 42.6987,
+   "lon": 23.3195,
+   "cap": 600,
+   "start": "2027-03-24T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/igorrr-secret-chiefs-3-fange-live-in-sofia-8932",
+   "src": "bilet",
+   "addr": "Център, ул. Пиротска 5"
   },
   {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
