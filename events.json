@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T12:48:42.540313+00:00",
- "count": 62,
+ "generated": "2026-12-24T12:15:27.125343+00:00",
+ "count": 65,
  "sources_ok": [
   "arena",
   "bilet",
@@ -24,78 +24,7 @@
    "lat": 42.6847,
    "lon": 23.3188,
    "cap": 3380,
-   "start": "2026-12-21T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Перото",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-21T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Музикални пътеки",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-21T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Спектакъл „Дядо Коледа Шоу“",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-21T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Под прикритие 6 – Финалът на голям екран",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-21T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "Джулиан Шнабел: Баския | Basquiat (1996)",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-22T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "БОРО ПЪРВИ LIVE - Бар Петък - 22.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-22T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/boro-purvi-live-bar-petuk-22122026-9275",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
-  {
-   "name": "Дядо Коледа Шоу",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-23T19:00:00+03:00",
+   "start": "2026-12-26T19:00:00+03:00",
    "url": "",
    "src": "ndk"
   },
@@ -208,14 +137,14 @@
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
-   "name": "Hapoel IBI Tel Aviv vs. Partizan Mozzart Bet Belgrade",
-   "venue": "Арена 8888 София",
-   "lat": 42.67137,
-   "lon": 23.36932,
-   "cap": 12000,
-   "start": "2026-12-29T20:00:00+03:00",
+   "name": "Музикални пътеки",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2026-12-29T19:00:00+03:00",
    "url": "",
-   "src": "arena"
+   "src": "ndk"
   },
   {
    "name": "New Year 2027 - BOOGIE WONDERLAND",
@@ -272,6 +201,39 @@
    "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
+   "name": "Asia meets the Balkans NYE",
+   "venue": "Sky Bonsai Bar",
+   "lat": 42.625227,
+   "lon": 23.375121,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/asia-meets-the-balkans-nye-9455",
+   "src": "bilet",
+   "addr": "Crowne Plaza, ж.к. Младост 4 ,булевард Александър Малинов 111"
+  },
+  {
+   "name": "КЛУБ НЕДЕЛЯ | Нова Година на Домашно",
+   "venue": "One Gallery",
+   "lat": 42.695371,
+   "lon": 23.3269568,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/klub-nedela-nova-godina-na-domashno-9380",
+   "src": "bilet",
+   "addr": "ул. \"Дякон Игнатий\" 1, 1000 София Център"
+  },
+  {
+   "name": "NEW YEAR DANCE NIGHT with The Wonder Girls / Club Mixtape 5 / 31.12",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/new-year-dance-night-with-the-wonder-girls-club-mixtape-5-3112-9348",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
    "name": "NYE 2027 - Бар Петък - 31.12.2026",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -281,6 +243,17 @@
    "url": "https://www.bilet.bg/bg/events/nye-2027-bar-petuk-31122026-9393",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "SHAME NEW YEAR Party",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
   },
   {
    "name": "Празничен новогодишен концерт",
@@ -323,6 +296,26 @@
    "src": "ndk"
   },
   {
+   "name": "„Честит рожден ден, Тони!“",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-09T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Боб Рафелсън: Пет леки пиеси | Five Easy Pieces (1970)",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-12T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
    "name": "Hapoel IBI Tel Aviv vs. Maccabi Rapyd Tel Aviv",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -333,6 +326,26 @@
    "src": "arena"
   },
   {
+   "name": "Кино Люмиер",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-14T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Снежанка на лед",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-14T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
    "name": "Hapoel IBI Tel Aviv vs. Paris Basketball",
    "venue": "Арена 8888 София",
    "lat": 42.67137,
@@ -341,6 +354,16 @@
    "start": "2027-01-14T20:00:00+03:00",
    "url": "",
    "src": "arena"
+  },
+  {
+   "name": "Сатоши Кон: Перфектно синьо | Perfect Blue (1997) | ENG SUB",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-15T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
   },
   {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
@@ -446,6 +469,17 @@
    "url": "https://www.bilet.bg/bg/events/molets-zhar-ndk-2202-9373",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
+  },
+  {
+   "name": "ДИАНА LIVE - Бар Петък - 24.02.2027",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2027-02-24T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/diana-live-bar-petuk-24022027-9521",
+   "src": "bilet",
+   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Energy Matrix",

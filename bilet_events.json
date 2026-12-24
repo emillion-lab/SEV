@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-24T11:44:59.363491",
+ "generated": "2026-12-24T12:15:27.058518",
  "count": 44,
  "events": [
   {
@@ -356,6 +356,17 @@
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
+   "name": "Jon1st (UK, DMC World Champion) & Nago (NL) at Club PAVE",
+   "venue": "клуб Паве",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-16T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/jon1st-uk-dmc-world-champion-nago-nl-at-club-pave-9465",
+   "src": "bilet",
+   "addr": "пл. Славейков 4"
+  },
+  {
    "name": "Дани Илиева – „Ще целуна ли“ | Концерт-промоция на първия албум",
    "venue": "НДК",
    "lat": 42.6866,
@@ -453,17 +464,6 @@
    "url": "https://www.bilet.bg/bg/events/chris-norman-live-sofia-8264",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
-  },
-  {
-   "name": "IGORRR, SECRET CHIEFS 3 & FANGE live in Sofia",
-   "venue": "Пиротска 5",
-   "lat": 42.6987,
-   "lon": 23.3195,
-   "cap": 600,
-   "start": "2027-03-24T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/igorrr-secret-chiefs-3-fange-live-in-sofia-8932",
-   "src": "bilet",
-   "addr": "Център, ул. Пиротска 5"
   },
   {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
