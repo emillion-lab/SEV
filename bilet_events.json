@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-24T12:15:27.058518",
- "count": 44,
+ "generated": "2026-12-24T21:23:13.090499",
+ "count": 42,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -334,17 +334,6 @@
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
-   "name": "SHAME NEW YEAR Party",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
-  {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -354,17 +343,6 @@
    "url": "https://www.bilet.bg/bg/events/dobs-live-bar-petuk-16012027-9357",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
-  {
-   "name": "Jon1st (UK, DMC World Champion) & Nago (NL) at Club PAVE",
-   "venue": "клуб Паве",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-01-16T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/jon1st-uk-dmc-world-champion-nago-nl-at-club-pave-9465",
-   "src": "bilet",
-   "addr": "пл. Славейков 4"
   },
   {
    "name": "Дани Илиева – „Ще целуна ли“ | Концерт-промоция на първия албум",
