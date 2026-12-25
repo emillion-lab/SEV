@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-24T21:23:13.090499",
- "count": 42,
+ "generated": "2026-12-25T11:41:13.803644",
+ "count": 44,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 25.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-25T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2512-9431",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Разходка с Коледно Влакче София 26.12",
@@ -334,6 +323,28 @@
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
+   "name": "SHAME NEW YEAR Party",
+   "venue": "Малката Текила",
+   "lat": 42.695,
+   "lon": 23.328,
+   "cap": 400,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
+   "src": "bilet",
+   "addr": "ул. Ангел Кънчев 1"
+  },
+  {
+   "name": "MESMERIC NYE27 | MIHNEA ROG (RO) + more",
+   "venue": "Club Mesmeric",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-31T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/mesmeric-nye27-mihnea-rog-ro-more-9216",
+   "src": "bilet",
+   "addr": "София Център, ул. Фритьоф Нансен 25 София"
+  },
+  {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -464,6 +475,17 @@
    "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
+  },
+  {
+   "name": "Chicago TCE Live - София",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-11-25T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/chicago-tce-live-sofia-9496",
+   "src": "bilet",
+   "addr": "пл. „България“ №1"
   }
  ]
 }
