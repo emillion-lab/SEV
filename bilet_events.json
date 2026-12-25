@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-25T11:41:13.803644",
+ "generated": "2026-12-25T21:24:44.051054",
  "count": 44,
  "events": [
   {
@@ -389,6 +389,17 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
+   "name": "\"Концерт Първи\" на Венера по Залез",
+   "venue": "Дом на културата \"Средец\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-28T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/kontsert-purvi-na-venera-po-zalez-9276",
+   "src": "bilet",
+   "addr": "бул. Кракра 2А"
+  },
+  {
    "name": "Гостоприемно лидерство: на прага на нови идеи и действия",
    "venue": "Международно Висше Бизнес Училище",
    "lat": 42.6558468,
@@ -475,17 +486,6 @@
    "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
-  },
-  {
-   "name": "Chicago TCE Live - София",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2027-11-25T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/chicago-tce-live-sofia-9496",
-   "src": "bilet",
-   "addr": "пл. „България“ №1"
   }
  ]
 }
