@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-25T21:24:44.051054",
+ "generated": "2026-12-26T11:08:37.888597",
  "count": 44,
  "events": [
   {
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 26.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-26T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2612-9432",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "КОЛЕДНО ПАРТИ  Kottarashky Sando и Wladigeroff Brothers",
@@ -268,6 +257,17 @@
    "addr": "София Център, ул. Московска 3, 1000 София"
   },
   {
+   "name": "София е измислица 2027 (New Year Party) @ Toplocentrala",
+   "venue": "Топлоцентрала",
+   "lat": 42.6800029,
+   "lon": 23.3155763,
+   "cap": 500,
+   "start": "2026-12-31T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/sofia-e-izmislitsa-2027-new-year-party-at-toplocentrala-9203",
+   "src": "bilet",
+   "addr": "София, ул. \"Емил Берсински\" № 5"
+  },
+  {
    "name": "Asia meets the Balkans NYE",
    "venue": "Sky Bonsai Bar",
    "lat": 42.625227,
@@ -334,6 +334,17 @@
    "addr": "ул. Ангел Кънчев 1"
   },
   {
+   "name": "SODA // Happy New Year //",
+   "venue": "Bar Soda",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2026-12-31T22:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/soda-happy-new-year-9256",
+   "src": "bilet",
+   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
+  },
+  {
    "name": "MESMERIC NYE27 | MIHNEA ROG (RO) + more",
    "venue": "Club Mesmeric",
    "lat": null,
@@ -387,17 +398,6 @@
    "url": "https://www.bilet.bg/bg/events/disney-fantazia-kontsert-na-zhivo-8636",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
-  },
-  {
-   "name": "\"Концерт Първи\" на Венера по Залез",
-   "venue": "Дом на културата \"Средец\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-01-28T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/kontsert-purvi-na-venera-po-zalez-9276",
-   "src": "bilet",
-   "addr": "бул. Кракра 2А"
   },
   {
    "name": "Гостоприемно лидерство: на прага на нови идеи и действия",
