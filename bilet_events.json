@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-26T11:08:37.888597",
- "count": 44,
+ "generated": "2026-12-26T20:13:59.823702",
+ "count": 45,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,28 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "КОЛЕДНО ПАРТИ  Kottarashky Sando и Wladigeroff Brothers",
-   "venue": "Чехословашки клуб",
-   "lat": 42.6930494,
-   "lon": 23.337049,
-   "cap": 500,
-   "start": "2026-12-26T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/koledno-parti-kottarashky-sando-i-wladigeroff-brothers-9377",
-   "src": "bilet",
-   "addr": "София Център, ул. Кракра 15, 1504 София"
-  },
-  {
-   "name": "Керана и Космонавтите на живо в клуб Mixtape 5 / 26.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-26T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/kerana-i-kosmonavtite-na-zhivo-v-klub-mixtape-5-2612-9169",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "LAST-MINUTE CHRISTMAS Party",
@@ -222,6 +200,17 @@
    "url": "https://www.bilet.bg/bg/events/new-years-all-stars-9242",
    "src": "bilet",
    "addr": "ул. \"Върбица\" 12"
+  },
+  {
+   "name": "Stochna New Year's EVE 2027",
+   "venue": "Stochna Kitchen Brewery",
+   "lat": 42.7084501,
+   "lon": 23.3327913,
+   "cap": 500,
+   "start": "2026-12-31T20:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/stochna-new-years-eve-2027-9398",
+   "src": "bilet",
+   "addr": "Орландовци, ул. Индустриална София"
   },
   {
    "name": "BLVKCAT & WORLD UP pres. NEW YEAR CARNIVAL 2027 @ Pirotska 5",
@@ -455,6 +444,17 @@
    "addr": " ул. Винсент ван Гог 7"
   },
   {
+   "name": "TARJA: FRISSON LIVE 2027 - Sofia",
+   "venue": "Зала Христо Ботев Студентски Град",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-03-18T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/tarja-frisson-live-2027-sofia-8439",
+   "src": "bilet",
+   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
+  },
+  {
    "name": "Chris Norman Live Sofia",
    "venue": "НДК",
    "lat": 42.6866,
@@ -475,6 +475,17 @@
    "url": "https://www.bilet.bg/bg/events/golemite-chudesata-v-nas-s-megi-dimcheva-i-madlen-algafari-9470",
    "src": "bilet",
    "addr": "пл. „България“ №1"
+  },
+  {
+   "name": "Аз рисувам като ... Анри Матис - ателие за възрастни",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2027-04-24T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-8542",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "Next Level HR 2027: The Human Dilemma",
