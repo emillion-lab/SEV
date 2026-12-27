@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-27T11:17:59.342897",
- "count": 41,
+ "generated": "2026-12-27T20:49:46.846242",
+ "count": 40,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,50 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Dead Man's Hat | Video Promo + Acoustic Live",
-   "venue": "клуб Паве",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-27T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/dead-mans-hat-video-promo-acoustic-live-9411",
-   "src": "bilet",
-   "addr": "пл. Славейков 4"
-  },
-  {
-   "name": "ORATNITZA LIVE at Club Mixtape 5 / 27.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-27T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/oratnitza-live-at-club-mixtape-5-2712-9040",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "РУШИ | 27.12 | Малката Текила София",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-27T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/rushi-2712-malkata-tekila-sofia-9148",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
-  },
-  {
-   "name": "OGI 23 LIVE - Бар Петък - 27.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-27T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/ogi-23-live-bar-petuk-27122026-9262",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Разходка с Коледно Влакче София 28.12",
@@ -356,6 +312,17 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
+   "name": "U.D.O. - TRIPLE ANNIVERSARY Tour 2027",
+   "venue": "Зала Христо Ботев Студентски Град",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-02-04T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/udo-triple-anniversary-tour-2027-8085",
+   "src": "bilet",
+   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
+  },
+  {
    "name": "Гостоприемно лидерство: на прага на нови идеи и действия",
    "venue": "Международно Висше Бизнес Училище",
    "lat": 42.6558468,
@@ -411,6 +378,17 @@
    "addr": " ул. Винсент ван Гог 7"
   },
   {
+   "name": "Тлен - Сън Наяве Album Promo",
+   "venue": "Дом на културата \"Средец\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-03-13T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/tlen-sun-naave-album-promo-9522",
+   "src": "bilet",
+   "addr": "бул. Кракра 2А"
+  },
+  {
    "name": "TARJA: FRISSON LIVE 2027 - Sofia",
    "venue": "Зала Христо Ботев Студентски Град",
    "lat": null,
@@ -431,6 +409,17 @@
    "url": "https://www.bilet.bg/bg/events/chris-norman-live-sofia-8264",
    "src": "bilet",
    "addr": "НДК, пл. „България“ № 1"
+  },
+  {
+   "name": "ЖИВИ ДИНОЗАВРИ - В търсене на яйцето - София",
+   "venue": "Асикс Арена",
+   "lat": 42.669,
+   "lon": 23.3757,
+   "cap": 4000,
+   "start": "2027-04-11T13:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/zhivi-dinozavri-v-tursene-na-aytseto-sofia-7913",
+   "src": "bilet",
+   "addr": "Ул. Манастирска 35, кв. Гео Милев, София 1111"
   },
   {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
