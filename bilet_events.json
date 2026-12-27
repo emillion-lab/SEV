@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-26T20:13:59.823702",
- "count": 45,
+ "generated": "2026-12-27T11:17:59.342897",
+ "count": 41,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,39 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "LAST-MINUTE CHRISTMAS Party",
-   "venue": "One Gallery",
-   "lat": 42.695371,
-   "lon": 23.3269568,
-   "cap": 500,
-   "start": "2026-12-26T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/last-minute-christmas-party-9478",
-   "src": "bilet",
-   "addr": "ул. \"Дякон Игнатий\" 1, 1000 София Център"
-  },
-  {
-   "name": "Nєхt ➱ CHRISTIAN CRAKEN & PHOENIX MOVEMENT AT CLWD Sofia - 26 DEC",
-   "venue": "CLWD",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-26T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/njeht-christian-craken-phoenix-movement-at-clwd-sofia-26-dec-9287",
-   "src": "bilet",
-   "addr": "София Център, ул. Шипка 6"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 27.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-27T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2712-9433",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Dead Man's Hat | Video Promo + Acoustic Live",
@@ -475,17 +442,6 @@
    "url": "https://www.bilet.bg/bg/events/golemite-chudesata-v-nas-s-megi-dimcheva-i-madlen-algafari-9470",
    "src": "bilet",
    "addr": "пл. „България“ №1"
-  },
-  {
-   "name": "Аз рисувам като ... Анри Матис - ателие за възрастни",
-   "venue": "АРТ Къща",
-   "lat": 42.6892355,
-   "lon": 23.3087338,
-   "cap": 500,
-   "start": "2027-04-24T18:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-8542",
-   "src": "bilet",
-   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "Next Level HR 2027: The Human Dilemma",
