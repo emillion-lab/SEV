@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-28T13:27:45.908751",
+ "generated": "2026-12-28T14:02:28.265158",
  "count": 43,
  "events": [
   {
@@ -13,6 +13,28 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
+  },
+  {
+   "name": "Trezzu: Коледната звезда на София (лимитирано издание)",
+   "venue": "Център на София",
+   "lat": 42.6866623,
+   "lon": 23.3202078,
+   "cap": 500,
+   "start": "2026-12-28T16:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/trezzu-kolednata-zvezda-na-sofia-limitirano-izdanie-9401",
+   "src": "bilet",
+   "addr": "Център на София"
+  },
+  {
+   "name": "Trezzu: Маями обир. Свободен час – играйте, когато ви е удобно (до 10 януари)",
+   "venue": "Център на София",
+   "lat": 42.6866623,
+   "lon": 23.3202078,
+   "cap": 500,
+   "start": "2026-12-28T16:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-10-anuari-9400",
+   "src": "bilet",
+   "addr": "Център на София"
   },
   {
    "name": "D2 на живо в клуб Mixtape 5 / 28.12",
@@ -345,17 +367,6 @@
    "addr": " ул. Винсент ван Гог 7"
   },
   {
-   "name": "Точките в изкуството: Цикъл в 5 точки",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-02-12T16:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/tochkite-v-izkustvoto-tsikul-v-5-tochki-9458",
-   "src": "bilet",
-   "addr": "ул. Оборище 73"
-  },
-  {
    "name": "Молец - \"ЖАР\" -  НДК - 22.02.",
    "venue": "НДК",
    "lat": 42.6866,
@@ -464,17 +475,6 @@
    "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
-  },
-  {
-   "name": "Work SHIFT: MOVE",
-   "venue": "Planet Schwarz Tech Theater",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-06-08T09:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/work-shift-move-9225",
-   "src": "bilet",
-   "addr": "Промишлена зона Хладилника, бул. \"Черни връх\" 51, офис х"
   }
  ]
 }
