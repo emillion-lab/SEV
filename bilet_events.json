@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-27T20:49:46.846242",
- "count": 40,
+ "generated": "2026-12-28T13:27:45.908751",
+ "count": 43,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -13,17 +13,6 @@
    "url": "https://www.bilet.bg/bg/events/ledena-purzalka-stara-zagora-9469",
    "src": "bilet",
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 28.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-28T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-2812-9435",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "D2 на живо в клуб Mixtape 5 / 28.12",
@@ -268,6 +257,28 @@
    "addr": "София Център, ул. Фритьоф Нансен 25 София"
   },
   {
+   "name": "INSMOUTH reunion live in Sofia",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2027-01-09T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/insmouth-reunion-live-in-sofia-9061",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "СТОЙНОСТ ALBUM PROMO + MOTHMANKILLER x FIFTH HOUR at Club Mixtape 5 / 15.01",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2027-01-15T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/stoynost-album-promo-mothmankiller-x-fifth-hour-at-club-mixtape-5-1501-9511",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
    "venue": "Networking Premium (Гурко 16)",
    "lat": 42.6919,
@@ -332,6 +343,17 @@
    "url": "https://www.bilet.bg/bg/events/gostopriemno-liderstvo-na-praga-na-novi-idei-i-deystvia-9472",
    "src": "bilet",
    "addr": " ул. Винсент ван Гог 7"
+  },
+  {
+   "name": "Точките в изкуството: Цикъл в 5 точки",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-02-12T16:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/tochkite-v-izkustvoto-tsikul-v-5-tochki-9458",
+   "src": "bilet",
+   "addr": "ул. Оборище 73"
   },
   {
    "name": "Молец - \"ЖАР\" -  НДК - 22.02.",
@@ -442,6 +464,17 @@
    "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
+  },
+  {
+   "name": "Work SHIFT: MOVE",
+   "venue": "Planet Schwarz Tech Theater",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-06-08T09:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/work-shift-move-9225",
+   "src": "bilet",
+   "addr": "Промишлена зона Хладилника, бул. \"Черни връх\" 51, офис х"
   }
  ]
 }
