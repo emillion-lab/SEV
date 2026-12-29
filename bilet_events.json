@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-28T14:02:28.265158",
- "count": 43,
+ "generated": "2026-12-29T00:42:18.570027",
+ "count": 42,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -35,28 +35,6 @@
    "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-10-anuari-9400",
    "src": "bilet",
    "addr": "Център на София"
-  },
-  {
-   "name": "D2 на живо в клуб Mixtape 5 / 28.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-28T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/d2-na-zhivo-v-klub-mixtape-5-2812-8965",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "HUG OR HANDSHAKE LIVE - Бар Петък - 28.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-28T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/hug-or-handshake-live-bar-petuk-28122026-9331",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Разходка с Коледно Влакче София 29.12",
@@ -464,6 +442,17 @@
    "url": "https://www.bilet.bg/bg/events/golemite-chudesata-v-nas-s-megi-dimcheva-i-madlen-algafari-9470",
    "src": "bilet",
    "addr": "пл. „България“ №1"
+  },
+  {
+   "name": "Аз рисувам като ... Пол Сезан - ателие за деца",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2027-05-15T10:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-pol-sezan-atelie-za-detsa-8561",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "Next Level HR 2027: The Human Dilemma",
