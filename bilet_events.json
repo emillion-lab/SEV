@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-30T12:02:26.620721",
+ "generated": "2026-12-30T22:15:31.864101",
  "count": 39,
  "events": [
   {
@@ -26,13 +26,13 @@
    "addr": "Център на София"
   },
   {
-   "name": "Trezzu: Маями обир. Свободен час – играйте, когато ви е удобно (до 10 януари)",
+   "name": "Trezzu: Маями обир. Свободен час – играйте, когато ви е удобно (до 31 януари)",
    "venue": "Център на София",
    "lat": 42.6866623,
    "lon": 23.3202078,
    "cap": 500,
    "start": "2026-12-28T16:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-10-anuari-9400",
+   "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-31-anuari-9400",
    "src": "bilet",
    "addr": "Център на София"
   },
@@ -224,6 +224,17 @@
    "addr": "София Център, ул. Фритьоф Нансен 25 София"
   },
   {
+   "name": "Разходка с Коледно Влакче София 03.01",
+   "venue": " София Ал. Невски ",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-03T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0301-9441",
+   "src": "bilet",
+   "addr": " София ул. Ал. Невски "
+  },
+  {
    "name": "INSMOUTH reunion live in Sofia",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -389,28 +400,6 @@
    "addr": "Ул. Манастирска 35, кв. Гео Милев, София 1111"
   },
   {
-   "name": "Аз рисувам като ... Винсент Ван Гог - ателие за възрастни",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-04-11T17:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-vinsent-van-gog-atelie-za-vuzrastni-9314",
-   "src": "bilet",
-   "addr": "ул. Оборище 73"
-  },
-  {
-   "name": "moMENtum, Вечерно събитие за мъже с водещ Тиери Франсоа",
-   "venue": "Пространството",
-   "lat": 42.6574085,
-   "lon": 23.3649572,
-   "cap": 500,
-   "start": "2027-04-22T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/momentum-vecherno-subitie-za-muzhe-s-vodesht-tieri-fransoa-9536",
-   "src": "bilet",
-   "addr": "София Център, ул. Шейново 7 , 1504 София"
-  },
-  {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
    "venue": "НДК",
    "lat": 42.6866,
@@ -431,6 +420,17 @@
    "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
+  },
+  {
+   "name": "Chicago TCE Live - София",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-11-25T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/chicago-tce-live-sofia-9496",
+   "src": "bilet",
+   "addr": "пл. „България“ №1"
   }
  ]
 }
