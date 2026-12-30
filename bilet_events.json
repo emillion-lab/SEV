@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-29T22:17:46.619169",
- "count": 40,
+ "generated": "2026-12-30T12:02:26.620721",
+ "count": 39,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -35,17 +35,6 @@
    "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-10-anuari-9400",
    "src": "bilet",
    "addr": "Център на София"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 30.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-30T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-3012-9437",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "Разходка с Коледно Влакче София 31.12",
@@ -400,6 +389,28 @@
    "addr": "Ул. Манастирска 35, кв. Гео Милев, София 1111"
   },
   {
+   "name": "Аз рисувам като ... Винсент Ван Гог - ателие за възрастни",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-04-11T17:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-vinsent-van-gog-atelie-za-vuzrastni-9314",
+   "src": "bilet",
+   "addr": "ул. Оборище 73"
+  },
+  {
+   "name": "moMENtum, Вечерно събитие за мъже с водещ Тиери Франсоа",
+   "venue": "Пространството",
+   "lat": 42.6574085,
+   "lon": 23.3649572,
+   "cap": 500,
+   "start": "2027-04-22T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/momentum-vecherno-subitie-za-muzhe-s-vodesht-tieri-fransoa-9536",
+   "src": "bilet",
+   "addr": "София Център, ул. Шейново 7 , 1504 София"
+  },
+  {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
    "venue": "НДК",
    "lat": 42.6866,
@@ -420,28 +431,6 @@
    "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
-  },
-  {
-   "name": "Аз рисувам като ... Клод Моне - ателие за възрастни",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-05-30T17:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-klod-mone-atelie-za-vuzrastni-9321",
-   "src": "bilet",
-   "addr": "ул. Оборище 73"
-  },
-  {
-   "name": "Work SHIFT: MOVE",
-   "venue": "Planet Schwarz Tech Theater",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-06-08T09:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/work-shift-move-9225",
-   "src": "bilet",
-   "addr": "Промишлена зона Хладилника, бул. \"Черни връх\" 51, офис х"
   }
  ]
 }
