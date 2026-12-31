@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-30T22:15:31.864101",
- "count": 39,
+ "generated": "2026-12-31T12:31:56.301279",
+ "count": 36,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -35,17 +35,6 @@
    "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-31-anuari-9400",
    "src": "bilet",
    "addr": "Център на София"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 31.12",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-31T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-3112-9438",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "BABYLON Нова година като на кино",
@@ -222,17 +211,6 @@
    "url": "https://www.bilet.bg/bg/events/mesmeric-nye27-mihnea-rog-ro-more-9216",
    "src": "bilet",
    "addr": "София Център, ул. Фритьоф Нансен 25 София"
-  },
-  {
-   "name": "Разходка с Коледно Влакче София 03.01",
-   "venue": " София Ал. Невски ",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-01-03T11:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0301-9441",
-   "src": "bilet",
-   "addr": " София ул. Ал. Невски "
   },
   {
    "name": "INSMOUTH reunion live in Sofia",
@@ -420,17 +398,6 @@
    "url": "https://www.bilet.bg/bg/events/next-level-hr-2027-the-human-dilemma-9485",
    "src": "bilet",
    "addr": "бул. Цариградско шосе 147"
-  },
-  {
-   "name": "Chicago TCE Live - София",
-   "venue": "НДК",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 3380,
-   "start": "2027-11-25T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/chicago-tce-live-sofia-9496",
-   "src": "bilet",
-   "addr": "пл. „България“ №1"
   }
  ]
 }
