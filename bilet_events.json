@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-31T12:56:08.513220",
- "count": 36,
+ "generated": "2026-12-31T21:59:20.690646",
+ "count": 32,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -70,17 +70,6 @@
    "addr": "ул. \"Върбица\" 12"
   },
   {
-   "name": "Stochna New Year's EVE 2027",
-   "venue": "Stochna Kitchen Brewery",
-   "lat": 42.7084501,
-   "lon": 23.3327913,
-   "cap": 500,
-   "start": "2026-12-31T20:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/stochna-new-years-eve-2027-9398",
-   "src": "bilet",
-   "addr": "Орландовци, ул. Индустриална София"
-  },
-  {
    "name": "BLVKCAT & WORLD UP pres. NEW YEAR CARNIVAL 2027 @ Pirotska 5",
    "venue": "Пиротска 5",
    "lat": 42.6987,
@@ -136,28 +125,6 @@
    "addr": "Crowne Plaza, ж.к. Младост 4 ,булевард Александър Малинов 111"
   },
   {
-   "name": "Blender Club New Year's Eve 2027 @ Чистилището",
-   "venue": "Чистилището",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/blender-club-new-years-eve-2027-at-chistilishteto-9399",
-   "src": "bilet",
-   "addr": "кв. Орландовци, ул. „Индустриална“ № 7"
-  },
-  {
-   "name": "КЛУБ НЕДЕЛЯ | Нова Година на Домашно",
-   "venue": "One Gallery",
-   "lat": 42.695371,
-   "lon": 23.3269568,
-   "cap": 500,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/klub-nedela-nova-godina-na-domashno-9380",
-   "src": "bilet",
-   "addr": "ул. \"Дякон Игнатий\" 1, 1000 София Център"
-  },
-  {
    "name": "NEW YEAR DANCE NIGHT with The Wonder Girls / Club Mixtape 5 / 31.12",
    "venue": "Mixtape 5",
    "lat": 42.6866,
@@ -169,17 +136,6 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
-   "name": "NYE 2027 - Бар Петък - 31.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/nye-2027-bar-petuk-31122026-9393",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
-  },
-  {
    "name": "SHAME NEW YEAR Party",
    "venue": "Малката Текила",
    "lat": 42.695,
@@ -189,28 +145,6 @@
    "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
    "src": "bilet",
    "addr": "ул. Ангел Кънчев 1"
-  },
-  {
-   "name": "SODA // Happy New Year //",
-   "venue": "Bar Soda",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/soda-happy-new-year-9256",
-   "src": "bilet",
-   "addr": "Ndk, Bulgaria Blvd 2, 1463 Sofia"
-  },
-  {
-   "name": "MESMERIC NYE27 | MIHNEA ROG (RO) + more",
-   "venue": "Club Mesmeric",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2026-12-31T23:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/mesmeric-nye27-mihnea-rog-ro-more-9216",
-   "src": "bilet",
-   "addr": "София Център, ул. Фритьоф Нансен 25 София"
   },
   {
    "name": "INSMOUTH reunion live in Sofia",
@@ -255,6 +189,17 @@
    "url": "https://www.bilet.bg/bg/events/dani-ilieva-shte-tseluna-li-kontsert-promotsia-na-purvia-album-9336",
    "src": "bilet",
    "addr": "НДК, бул. България 1, 1000 София"
+  },
+  {
+   "name": "Ritual For Yourself",
+   "venue": "София, бул. Гоце Делчев 102Б",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-23T15:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/ritual-for-yourself-9451",
+   "src": "bilet",
+   "addr": "София, бул. Гоце Делчев 102Б"
   },
   {
    "name": "Disney - ФАНТАЗИЯ - Концерт на живо",
@@ -376,6 +321,17 @@
    "url": "https://www.bilet.bg/bg/events/zhivi-dinozavri-v-tursene-na-aytseto-sofia-7913",
    "src": "bilet",
    "addr": "Ул. Манастирска 35, кв. Гео Милев, София 1111"
+  },
+  {
+   "name": "DiziCon 2027",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-04-17T09:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dizicon-2027-9202",
+   "src": "bilet",
+   "addr": "пл. „България“ №1"
   },
   {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
