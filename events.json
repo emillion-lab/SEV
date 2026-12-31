@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T14:02:28.328772+00:00",
- "count": 66,
+ "generated": "2026-12-31T12:56:08.594900+00:00",
+ "count": 63,
  "sources_ok": [
   "arena",
   "bilet",
@@ -30,13 +30,13 @@
    "addr": "Център на София"
   },
   {
-   "name": "Trezzu: Маями обир. Свободен час – играйте, когато ви е удобно (до 10 януари)",
+   "name": "Trezzu: Маями обир. Свободен час – играйте, когато ви е удобно (до 31 януари)",
    "venue": "Център на София",
    "lat": 42.6866623,
    "lon": 23.3202078,
    "cap": 500,
    "start": "2026-12-28T16:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-10-anuari-9400",
+   "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-31-anuari-9400",
    "src": "bilet",
    "addr": "Център на София"
   },
@@ -46,41 +46,9 @@
    "lat": 42.6847,
    "lon": 23.3188,
    "cap": 3380,
-   "start": "2026-12-28T19:00:00+03:00",
+   "start": "2026-12-31T19:00:00+03:00",
    "url": "",
    "src": "ndk"
-  },
-  {
-   "name": "Новогодишен оперетен бал",
-   "venue": "НДК Зала 1",
-   "lat": 42.6847,
-   "lon": 23.3188,
-   "cap": 3380,
-   "start": "2026-12-28T19:00:00+03:00",
-   "url": "",
-   "src": "ndk"
-  },
-  {
-   "name": "D2 на живо в клуб Mixtape 5 / 28.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-28T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/d2-na-zhivo-v-klub-mixtape-5-2812-8965",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "HUG OR HANDSHAKE LIVE - Бар Петък - 28.12.2026",
-   "venue": "Networking Premium (Гурко 16)",
-   "lat": 42.6919,
-   "lon": 23.326,
-   "cap": 500,
-   "start": "2026-12-28T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/hug-or-handshake-live-bar-petuk-28122026-9331",
-   "src": "bilet",
-   "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
   },
   {
    "name": "Музикални пътеки",
@@ -88,7 +56,7 @@
    "lat": 42.6847,
    "lon": 23.3188,
    "cap": 3380,
-   "start": "2026-12-29T19:00:00+03:00",
+   "start": "2026-12-31T19:00:00+03:00",
    "url": "",
    "src": "ndk"
   },
@@ -295,16 +263,6 @@
    "src": "ndk"
   },
   {
-   "name": "Hapoel IBI Tel Aviv vs. Maccabi Rapyd Tel Aviv",
-   "venue": "Арена 8888 София",
-   "lat": 42.67137,
-   "lon": 23.36932,
-   "cap": 12000,
-   "start": "2027-01-12T20:00:00+03:00",
-   "url": "",
-   "src": "arena"
-  },
-  {
    "name": "Кино Люмиер",
    "venue": "НДК Зала 1",
    "lat": 42.6847,
@@ -373,6 +331,16 @@
    "lon": 23.3188,
    "cap": 3380,
    "start": "2027-01-17T19:00:00+03:00",
+   "url": "",
+   "src": "ndk"
+  },
+  {
+   "name": "Legendary Rock Voices",
+   "venue": "НДК Зала 1",
+   "lat": 42.6847,
+   "lon": 23.3188,
+   "cap": 3380,
+   "start": "2027-01-19T19:00:00+03:00",
    "url": "",
    "src": "ndk"
   },
