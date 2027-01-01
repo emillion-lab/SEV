@@ -1,7 +1,7 @@
 {
  "source": "bilet.bg",
- "generated": "2026-12-31T21:59:20.690646",
- "count": 32,
+ "generated": "2027-01-01T12:59:36.482359",
+ "count": 41,
  "events": [
   {
    "name": "Ледена пързалка  Стара Загора",
@@ -15,136 +15,48 @@
    "addr": "бул. „Цар Симеон Велики“ / районът около парк „Алана“, СУ „Васил Левски“ и пешеходния център"
   },
   {
-   "name": "Trezzu: Коледната звезда на София (лимитирано издание)",
-   "venue": "Център на София",
-   "lat": 42.6866623,
-   "lon": 23.3202078,
-   "cap": 500,
-   "start": "2026-12-28T16:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/trezzu-kolednata-zvezda-na-sofia-limitirano-izdanie-9401",
-   "src": "bilet",
-   "addr": "Център на София"
-  },
-  {
-   "name": "Trezzu: Маями обир. Свободен час – играйте, когато ви е удобно (до 31 януари)",
-   "venue": "Център на София",
-   "lat": 42.6866623,
-   "lon": 23.3202078,
-   "cap": 500,
-   "start": "2026-12-28T16:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/trezzu-maami-obir-svoboden-chas-igrayte-kogato-vi-e-udobno-do-31-anuari-9400",
-   "src": "bilet",
-   "addr": "Център на София"
-  },
-  {
-   "name": "BABYLON Нова година като на кино",
-   "venue": "Дом на киното",
-   "lat": 42.7002409,
-   "lon": 23.3238314,
-   "cap": 500,
-   "start": "2026-12-31T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/babylon-nova-godina-kato-na-kino-9251",
-   "src": "bilet",
-   "addr": "ул. „Екзарх Йосиф“ 37"
-  },
-  {
-   "name": "Cabaret Red NYE 27",
-   "venue": "Концептуално пространство Дом",
+   "name": "Разходка с Коледно Влакче София 02.01",
+   "venue": " София Ал. Невски ",
    "lat": null,
    "lon": null,
    "cap": 500,
-   "start": "2026-12-31T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/cabaret-red-nye-27-9434",
+   "start": "2027-01-02T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0201-9440",
    "src": "bilet",
-   "addr": "София Център, ул. \"Петър Парчевич\" 49, 1000 София"
+   "addr": " София ул. Ал. Невски "
   },
   {
-   "name": "New Year’s All Stars",
-   "venue": "Théatro отсам канала",
-   "lat": 42.6873,
-   "lon": 23.3452,
-   "cap": 600,
-   "start": "2026-12-31T20:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/new-years-all-stars-9242",
-   "src": "bilet",
-   "addr": "ул. \"Върбица\" 12"
-  },
-  {
-   "name": "BLVKCAT & WORLD UP pres. NEW YEAR CARNIVAL 2027 @ Pirotska 5",
-   "venue": "Пиротска 5",
-   "lat": 42.6987,
-   "lon": 23.3195,
-   "cap": 600,
-   "start": "2026-12-31T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/blvkcat-world-up-pres-new-year-carnival-2027-at-pirotska-5-8972",
-   "src": "bilet",
-   "addr": "Център, ул. Пиротска 5"
-  },
-  {
-   "name": "Frat New Year 2027",
-   "venue": "Клуб ОБЛК",
+   "name": "Разходка с Коледно Влакче София 03.01",
+   "venue": " София Ал. Невски ",
    "lat": null,
    "lon": null,
    "cap": 500,
-   "start": "2026-12-31T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/frat-new-year-2027-9410",
+   "start": "2027-01-03T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/razhodka-s-koledno-vlakche-sofia-0301-9441",
    "src": "bilet",
-   "addr": "Бул. Цар Освободител №10"
+   "addr": " София ул. Ал. Невски "
   },
   {
-   "name": "Happy New Year//Gravity Bar",
-   "venue": "Gravity bar",
-   "lat": 42.6975117,
-   "lon": 23.3261987,
+   "name": "Rammstein+Marilyn Manson+Type O Negative Party",
+   "venue": "Стадион Васил Левски",
+   "lat": 42.6879,
+   "lon": 23.3396,
+   "cap": 43000,
+   "start": "2027-01-08T21:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rammsteinmarilyn-mansontype-o-negative-party-9530",
+   "src": "bilet",
+   "addr": "бул. Васил Левски 114"
+  },
+  {
+   "name": "Dead Man's Hat | Video Promo + Acoustic Live",
+   "venue": "клуб Паве",
+   "lat": null,
+   "lon": null,
    "cap": 500,
-   "start": "2026-12-31T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/happy-new-yeargravity-bar-9153",
+   "start": "2027-01-09T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/dead-mans-hat-video-promo-acoustic-live-9411",
    "src": "bilet",
-   "addr": "София Център, ул. Московска 3, 1000 София"
-  },
-  {
-   "name": "София е измислица 2027 (New Year Party) @ Toplocentrala",
-   "venue": "Топлоцентрала",
-   "lat": 42.6800029,
-   "lon": 23.3155763,
-   "cap": 500,
-   "start": "2026-12-31T21:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/sofia-e-izmislitsa-2027-new-year-party-at-toplocentrala-9203",
-   "src": "bilet",
-   "addr": "София, ул. \"Емил Берсински\" № 5"
-  },
-  {
-   "name": "Asia meets the Balkans NYE",
-   "venue": "Sky Bonsai Bar",
-   "lat": 42.625227,
-   "lon": 23.375121,
-   "cap": 500,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/asia-meets-the-balkans-nye-9455",
-   "src": "bilet",
-   "addr": "Crowne Plaza, ж.к. Младост 4 ,булевард Александър Малинов 111"
-  },
-  {
-   "name": "NEW YEAR DANCE NIGHT with The Wonder Girls / Club Mixtape 5 / 31.12",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/new-year-dance-night-with-the-wonder-girls-club-mixtape-5-3112-9348",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "SHAME NEW YEAR Party",
-   "venue": "Малката Текила",
-   "lat": 42.695,
-   "lon": 23.328,
-   "cap": 400,
-   "start": "2026-12-31T22:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/shame-new-year-party-9273",
-   "src": "bilet",
-   "addr": "ул. Ангел Кънчев 1"
+   "addr": "пл. Славейков 4"
   },
   {
    "name": "INSMOUTH reunion live in Sofia",
@@ -158,15 +70,59 @@
    "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
-   "name": "СТОЙНОСТ ALBUM PROMO + MOTHMANKILLER x FIFTH HOUR at Club Mixtape 5 / 15.01",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-01-15T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/stoynost-album-promo-mothmankiller-x-fifth-hour-at-club-mixtape-5-1501-9511",
+   "name": "Аз рисувам като ... Анри Матис - ателие за деца",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-15T16:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-detsa-8852",
    "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+   "addr": "ул. Оборище 73"
+  },
+  {
+   "name": "Аз рисувам като ... Анри Матис - ателие за възрастни",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-15T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-8853",
+   "src": "bilet",
+   "addr": "ул. Оборище 73"
+  },
+  {
+   "name": "Cake Paintings x Brunch x New Beginnings",
+   "venue": "Arena Armeets",
+   "lat": 42.6712266,
+   "lon": 23.3693538,
+   "cap": 500,
+   "start": "2027-01-16T11:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/cake-paintings-x-brunch-x-new-beginnings-9452",
+   "src": "bilet",
+   "addr": "бул. „Асен Йорданов“ 1, 1113 БАН IV км., София"
+  },
+  {
+   "name": "Аз рисувам като ... Анри Матис - ателие за деца",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2027-01-16T14:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-detsa-8553",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
+  },
+  {
+   "name": "Аз рисувам като ... Анри Матис - ателие за възрастни",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2027-01-16T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-8534",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "DOBS LIVE - Бар Петък - 16.01.2027",
@@ -178,6 +134,94 @@
    "url": "https://www.bilet.bg/bg/events/dobs-live-bar-petuk-16012027-9357",
    "src": "bilet",
    "addr": "ул. \"Ген. Гурко\" 21, 1000 София център, София"
+  },
+  {
+   "name": "Jon1st (UK, DMC World Champion) & Nago (NL) at Club PAVE",
+   "venue": "клуб Паве",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-16T23:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/jon1st-uk-dmc-world-champion-nago-nl-at-club-pave-9465",
+   "src": "bilet",
+   "addr": "пл. Славейков 4"
+  },
+  {
+   "name": "Magdalena Petrovich - Cello & Looper",
+   "venue": "Кино \" Влайкова\"",
+   "lat": 42.6902532,
+   "lon": 23.3405345,
+   "cap": 500,
+   "start": "2027-01-19T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/magdalena-petrovich-cello-looper-9546",
+   "src": "bilet",
+   "addr": "Г.К. Яворов, ул. \"Цар Иван Асен I\" 11, 1124 София"
+  },
+  {
+   "name": "DataCon Sofia 2027: First Principles",
+   "venue": "Planet Schwarz Tech Theater",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-20T09:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/datacon-sofia-2027-first-principles-8973",
+   "src": "bilet",
+   "addr": "Промишлена зона Хладилника, бул. \"Черни връх\" 51, офис х"
+  },
+  {
+   "name": "Писателско соаре „Мастило и мечти“ – Творческо предизвикателство: Десет пъти до полунощ",
+   "venue": "Мечталище",
+   "lat": 42.6708452,
+   "lon": 23.3237069,
+   "cap": 500,
+   "start": "2027-01-20T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/pisatelsko-soare-mastilo-i-mechti-tvorchesko-predizvikatelstvo-deset-puti-do-polunosht-9490",
+   "src": "bilet",
+   "addr": "Център гр. Лозенец, ул. \"Трепетлика\" 12, 1407 София"
+  },
+  {
+   "name": "Любовно бинго  / 20.01.2027",
+   "venue": "Gravity bar",
+   "lat": 42.6975117,
+   "lon": 23.3261987,
+   "cap": 500,
+   "start": "2027-01-20T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/lubovno-bingo-20012027-9264",
+   "src": "bilet",
+   "addr": "София Център, ул. Московска 3, 1000 София"
+  },
+  {
+   "name": "Надскочи себе си София",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-01-21T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/nadskochi-sebe-si-sofia-8960",
+   "src": "bilet",
+   "addr": "Малкото, Бл. „България“ 1, 1463 Ндк, София"
+  },
+  {
+   "name": "ROSETTE \"ЗА ХОРАТА И ТИШИНАТА\" EP Promo w/ FREAKDALE, OVERHOOK",
+   "venue": "клуб Паве",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-21T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/rosette-za-horata-i-tishinata-ep-promo-w-freakdale-overhook-9545",
+   "src": "bilet",
+   "addr": "пл. Славейков 4"
+  },
+  {
+   "name": "ROBBIE Z LIVE At OBLK | SPECIAL GUESTS: EVA LEA & STRASCHA | ALL AGES",
+   "venue": "Клуб ОБЛК",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-01-22T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/robbie-z-live-at-oblk-special-guests-eva-lea-strascha-all-ages-9533",
+   "src": "bilet",
+   "addr": "Бул. Цар Освободител №10"
   },
   {
    "name": "Дани Илиева – „Ще целуна ли“ | Концерт-промоция на първия албум",
@@ -213,15 +257,70 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "U.D.O. - TRIPLE ANNIVERSARY Tour 2027",
-   "venue": "Зала Христо Ботев Студентски Град",
+   "name": "\"Сензацията на деня\"-Блестящите",
+   "venue": "Арт зала Хайтов",
+   "lat": 42.6753427,
+   "lon": 23.3575957,
+   "cap": 500,
+   "start": "2027-01-23T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/senzatsiata-na-dena-blestashtite-8730",
+   "src": "bilet",
+   "addr": "ул. Ю. Гагарин 7"
+  },
+  {
+   "name": "Ети представя Жените в рока!",
+   "venue": "НДК",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 3380,
+   "start": "2027-01-23T20:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/eti-predstava-zhenite-v-roka-9542",
+   "src": "bilet",
+   "addr": "НДК, бул. България 1, 1000 София"
+  },
+  {
+   "name": "MON AMI – BACK To SKNNY BABY",
+   "venue": "Networking Premium (Гурко 16)",
+   "lat": 42.6919,
+   "lon": 23.326,
+   "cap": 500,
+   "start": "2027-01-24T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/mon-ami-back-to-sknny-baby-9528",
+   "src": "bilet",
+   "addr": "София Център, ул. Генерал Гурко 19, 1000 София"
+  },
+  {
+   "name": "\"Концерт Първи\" на Венера по Залез",
+   "venue": "Дом на културата \"Средец\"",
    "lat": null,
    "lon": null,
    "cap": 500,
-   "start": "2027-02-04T20:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/udo-triple-anniversary-tour-2027-8085",
+   "start": "2027-01-28T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/kontsert-purvi-na-venera-po-zalez-9276",
    "src": "bilet",
-   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
+   "addr": "бул. Кракра 2А"
+  },
+  {
+   "name": "Аз рисувам като ... Владимир Димитров - Майстора - ателие за деца",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2027-01-30T14:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-vladimir-dimitrov-maystora-atelie-za-detsa-8554",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
+  },
+  {
+   "name": "Аз рисувам като ... Майстора - ателие за възрастни",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2027-01-30T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-maystora-atelie-za-vuzrastni-8535",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "Гостоприемно лидерство: на прага на нови идеи и действия",
@@ -279,26 +378,26 @@
    "addr": " ул. Винсент ван Гог 7"
   },
   {
-   "name": "Тлен - Сън Наяве Album Promo",
-   "venue": "Дом на културата \"Средец\"",
-   "lat": null,
-   "lon": null,
+   "name": "Четирите Споразумения",
+   "venue": "Читалище „Светлина 1940“",
+   "lat": 42.6021716,
+   "lon": 23.4758232,
    "cap": 500,
-   "start": "2027-03-13T19:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/tlen-sun-naave-album-promo-9522",
+   "start": "2027-03-12T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/chetirite-sporazumenia-9426",
    "src": "bilet",
-   "addr": "бул. Кракра 2А"
+   "addr": "г.к. Стрелбище, ул. Тулча 20, София"
   },
   {
-   "name": "TARJA: FRISSON LIVE 2027 - Sofia",
-   "venue": "Зала Христо Ботев Студентски Град",
-   "lat": null,
-   "lon": null,
-   "cap": 500,
-   "start": "2027-03-18T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/tarja-frisson-live-2027-sofia-8439",
+   "name": "Conjurer live - Sofia - Mixtape 5",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2027-03-16T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/conjurer-live-sofia-mixtape-5-9116",
    "src": "bilet",
-   "addr": "Studentski Kompleks, ж.к. Студентски град 26, 1700 Sofia"
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "Chris Norman Live Sofia",
@@ -312,26 +411,26 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "ЖИВИ ДИНОЗАВРИ - В търсене на яйцето - София",
-   "venue": "Асикс Арена",
-   "lat": 42.669,
-   "lon": 23.3757,
-   "cap": 4000,
-   "start": "2027-04-11T13:30:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/zhivi-dinozavri-v-tursene-na-aytseto-sofia-7913",
-   "src": "bilet",
-   "addr": "Ул. Манастирска 35, кв. Гео Милев, София 1111"
-  },
-  {
-   "name": "DiziCon 2027",
-   "venue": "НДК",
+   "name": "Nо Face No Case (CZ) - EURO TOUR 2027",
+   "venue": "Mixtape 5",
    "lat": 42.6866,
    "lon": 23.319,
-   "cap": 3380,
-   "start": "2027-04-17T09:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/dizicon-2027-9202",
+   "cap": 900,
+   "start": "2027-03-21T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/no-face-no-case-cz-euro-tour-2027-9171",
    "src": "bilet",
-   "addr": "пл. „България“ №1"
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
+  },
+  {
+   "name": "Аз рисувам като ... Анри Матис - ателие за възрастни",
+   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
+   "lat": null,
+   "lon": null,
+   "cap": 500,
+   "start": "2027-04-23T19:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-9318",
+   "src": "bilet",
+   "addr": "ул. Оборище 73"
   },
   {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
