@@ -1,6 +1,6 @@
 {
  "source": "bilet.bg",
- "generated": "2027-01-01T12:59:36.482359",
+ "generated": "2027-01-01T22:22:53.778830",
  "count": 41,
  "events": [
   {
@@ -90,6 +90,17 @@
    "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-8853",
    "src": "bilet",
    "addr": "ул. Оборище 73"
+  },
+  {
+   "name": "СТОЙНОСТ ALBUM PROMO + MOTHMANKILLER x FIFTH HOUR at Club Mixtape 5 / 15.01",
+   "venue": "Mixtape 5",
+   "lat": 42.6866,
+   "lon": 23.319,
+   "cap": 900,
+   "start": "2027-01-15T19:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/stoynost-album-promo-mothmankiller-x-fifth-hour-at-club-mixtape-5-1501-9511",
+   "src": "bilet",
+   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
   },
   {
    "name": "Cake Paintings x Brunch x New Beginnings",
@@ -389,17 +400,6 @@
    "addr": "г.к. Стрелбище, ул. Тулча 20, София"
   },
   {
-   "name": "Conjurer live - Sofia - Mixtape 5",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-03-16T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/conjurer-live-sofia-mixtape-5-9116",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
    "name": "Chris Norman Live Sofia",
    "venue": "НДК",
    "lat": 42.6866,
@@ -411,26 +411,15 @@
    "addr": "НДК, пл. „България“ № 1"
   },
   {
-   "name": "Nо Face No Case (CZ) - EURO TOUR 2027",
-   "venue": "Mixtape 5",
-   "lat": 42.6866,
-   "lon": 23.319,
-   "cap": 900,
-   "start": "2027-03-21T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/no-face-no-case-cz-euro-tour-2027-9171",
-   "src": "bilet",
-   "addr": "Подлез @ Витамин Б, бул. Галерия, бул. Черни връх"
-  },
-  {
-   "name": "Аз рисувам като ... Анри Матис - ателие за възрастни",
-   "venue": "Читалище \"Алеко Константинов - 1897 г.\"",
-   "lat": null,
-   "lon": null,
+   "name": "Аз рисувам като ... Винсент Ван Гог - ателие за деца",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
    "cap": 500,
-   "start": "2027-04-23T19:00:00+03:00",
-   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-9318",
+   "start": "2027-04-10T14:30:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-vinsent-van-gog-atelie-za-detsa-8559",
    "src": "bilet",
-   "addr": "ул. Оборище 73"
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "Големите \"Чудесата в нас\" с Меги Димчева и Мадлен Алгафари",
@@ -442,6 +431,17 @@
    "url": "https://www.bilet.bg/bg/events/golemite-chudesata-v-nas-s-megi-dimcheva-i-madlen-algafari-9470",
    "src": "bilet",
    "addr": "пл. „България“ №1"
+  },
+  {
+   "name": "Аз рисувам като ... Анри Матис - ателие за възрастни",
+   "venue": "АРТ Къща",
+   "lat": 42.6892355,
+   "lon": 23.3087338,
+   "cap": 500,
+   "start": "2027-04-24T18:00:00+03:00",
+   "url": "https://www.bilet.bg/bg/events/az-risuvam-kato-anri-matis-atelie-za-vuzrastni-8542",
+   "src": "bilet",
+   "addr": "ул. \"Дукатска планина\" 18, 1606 София"
   },
   {
    "name": "Next Level HR 2027: The Human Dilemma",
